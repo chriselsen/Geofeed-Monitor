@@ -44912,7 +44912,7 @@
         "9.246.48.0/24",
         "9.246.49.0/24"
       ],
-      "country_pct": 93.88888888888889,
+      "country_pct": 95.0,
       "city_pct": 95.23809523809523
     },
     "Sokoto, NG": {
@@ -72133,7 +72133,7 @@
       "Unrecognized city name \"Meliadine\""
     ],
     "2605:59c7:a000:def::/64": [
-      "Unrecognized city name \"Mellen\""
+      "Unrecognized city name \"Mellen\" in US (known in: DE)"
     ],
     "2605:59c7:a000:8f5::/64": [
       "Unrecognized city name \"Mendocino\""
@@ -195236,9 +195236,9 @@
           "changed_at": "2026-06-15T23:49:41Z"
         },
         "iplocate": {
-          "country": "CZ",
+          "country": "BG",
           "city": "",
-          "changed_at": "2026-11-28T00:11:10Z"
+          "changed_at": "2026-11-29T00:12:10Z"
         }
       }
     },
@@ -195271,9 +195271,9 @@
           "changed_at": "2026-06-15T23:49:41Z"
         },
         "iplocate": {
-          "country": "CZ",
+          "country": "BG",
           "city": "",
-          "changed_at": "2026-11-28T00:11:10Z"
+          "changed_at": "2026-11-29T00:12:10Z"
         }
       }
     },
