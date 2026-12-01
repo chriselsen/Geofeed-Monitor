@@ -305,8 +305,8 @@
         "8.228.192.0/19",
         "8.230.64.0/19"
       ],
-      "country_pct": 94.73684210526315,
-      "city_pct": 91.22807017543859
+      "country_pct": 96.84210526315789,
+      "city_pct": 94.73684210526315
     },
     "Doha, QA": {
       "country": "QA",
@@ -765,8 +765,8 @@
         "34.96.32.0/24",
         "35.219.224.0/19"
       ],
-      "country_pct": 98.09523809523809,
-      "city_pct": 96.82539682539682
+      "country_pct": 99.04761904761905,
+      "city_pct": 98.4126984126984
     },
     "Montreal, CA": {
       "country": "CA",
@@ -875,8 +875,8 @@
         "34.4.24.0/22",
         "34.96.33.0/24"
       ],
-      "country_pct": 92.38095238095238,
-      "city_pct": 87.3015873015873
+      "country_pct": 96.19047619047619,
+      "city_pct": 93.65079365079364
     },
     "North Charleston, US": {
       "country": "US",
@@ -1057,8 +1057,8 @@
         "34.184.109.0/24",
         "34.34.252.0/24"
       ],
-      "country_pct": 98.88888888888889,
-      "city_pct": 98.14814814814815
+      "country_pct": 94.44444444444444,
+      "city_pct": 90.74074074074075
     },
     "Sao Paulo, BR": {
       "country": "BR",
@@ -1439,8 +1439,8 @@
         "34.184.30.0/24",
         "34.34.232.0/24"
       ],
-      "country_pct": 95.29411764705881,
-      "city_pct": 90.19607843137256
+      "country_pct": 97.6470588235294,
+      "city_pct": 94.11764705882352
     },
     "Tulsa, US": {
       "country": "US",
@@ -1484,8 +1484,8 @@
         "34.184.113.0/24",
         "34.34.238.0/24"
       ],
-      "country_pct": 96.0,
-      "city_pct": 93.33333333333333
+      "country_pct": 93.33333333333333,
+      "city_pct": 88.88888888888889
     },
     "Warsaw, PL": {
       "country": "PL",
@@ -19011,9 +19011,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IT",
-          "city": "Torino",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "CA",
+          "city": "Toronto",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IT",
@@ -19046,9 +19046,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IT",
-          "city": "Torino",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "CA",
+          "city": "Toronto",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IT",
@@ -19081,9 +19081,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -19116,9 +19116,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -21461,9 +21461,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "SA",
+          "city": "Dammam",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -21496,9 +21496,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "SA",
+          "city": "Dammam",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -21531,9 +21531,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "IT",
+          "city": "Milan",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IT",
@@ -22196,9 +22196,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "SA",
+          "city": "Dammam",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -22231,9 +22231,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "SA",
+          "city": "Dammam",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -23666,9 +23666,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IT",
-          "city": "Torino",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "CA",
+          "city": "Toronto",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IT",
@@ -23701,9 +23701,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IT",
-          "city": "Torino",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "CA",
+          "city": "Toronto",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IT",
@@ -23736,9 +23736,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -23771,9 +23771,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "CL",
-          "city": "Santiago",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "CL",
@@ -24051,9 +24051,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "IT",
+          "city": "Torino",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IT",
@@ -24646,9 +24646,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IT",
-          "city": "Torino",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IN",
@@ -24681,9 +24681,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IT",
-          "city": "Torino",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IN",
@@ -24891,9 +24891,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "IL",
+          "city": "Petah Tikva",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "US",
@@ -27586,9 +27586,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IL",
-          "city": "Petah Tikva",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IN",
@@ -27621,9 +27621,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ip2location": {
-          "country": "IL",
-          "city": "Petah Tikva",
-          "changed_at": "2026-11-15T04:11:00Z"
+          "country": "IN",
+          "city": "Delhi",
+          "changed_at": "2026-12-01T00:14:22Z"
         },
         "dbip": {
           "country": "IN",
