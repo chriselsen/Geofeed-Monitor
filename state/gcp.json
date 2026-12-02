@@ -95,8 +95,8 @@
         "8.34.211.0/24",
         "8.34.220.0/22"
       ],
-      "country_pct": 98.68852459016394,
-      "city_pct": 98.9010989010989
+      "country_pct": 99.34426229508196,
+      "city_pct": 99.45054945054946
     },
     "Columbus, US": {
       "country": "US",
@@ -366,7 +366,7 @@
         "35.242.192.0/18",
         "35.246.128.0/17"
       ],
-      "country_pct": 98.37837837837839,
+      "country_pct": 99.45945945945947,
       "city_pct": 0.0
     },
     "Groningen, NL": {
@@ -416,8 +416,8 @@
         "35.242.16.0/23",
         "8.236.144.0/20"
       ],
-      "country_pct": 98.6046511627907,
-      "city_pct": 65.89147286821705
+      "country_pct": 99.53488372093024,
+      "city_pct": 67.44186046511628
     },
     "Heringsdorf, DE": {
       "country": "DE",
@@ -430,7 +430,7 @@
         "34.2.96.0/20",
         "34.96.59.0/24"
       ],
-      "country_pct": 94.28571428571428,
+      "country_pct": 97.14285714285714,
       "city_pct": 92.85714285714286
     },
     "Hong Kong, HK": {
@@ -662,8 +662,8 @@
         "35.246.0.0/17",
         "8.228.32.0/19"
       ],
-      "country_pct": 98.57142857142858,
-      "city_pct": 97.61904761904762
+      "country_pct": 99.52380952380952,
+      "city_pct": 99.20634920634922
     },
     "Los Angeles, US": {
       "country": "US",
@@ -802,8 +802,8 @@
         "35.234.240.0/20",
         "35.242.43.0/24"
       ],
-      "country_pct": 98.66666666666667,
-      "city_pct": 97.77777777777777
+      "country_pct": 100.0,
+      "city_pct": 100.0
     },
     "Mumbai, IN": {
       "country": "IN",
@@ -875,8 +875,8 @@
         "34.4.24.0/22",
         "34.96.33.0/24"
       ],
-      "country_pct": 96.19047619047619,
-      "city_pct": 93.65079365079364
+      "country_pct": 97.14285714285714,
+      "city_pct": 95.23809523809523
     },
     "North Charleston, US": {
       "country": "US",
@@ -1007,7 +1007,7 @@
         "34.51.0.0/17",
         "34.96.55.0/24"
       ],
-      "country_pct": 92.0,
+      "country_pct": 98.0,
       "city_pct": 50.0
     },
     "Salt Lake City, US": {
@@ -1121,7 +1121,7 @@
         "8.228.128.0/18",
         "8.230.0.0/19"
       ],
-      "country_pct": 98.125,
+      "country_pct": 99.375,
       "city_pct": 66.66666666666666
     },
     "Singapore, SG": {
@@ -1183,8 +1183,8 @@
         "35.242.24.0/23",
         "35.247.128.0/18"
       ],
-      "country_pct": 98.18181818181819,
-      "city_pct": 97.57575757575758
+      "country_pct": 99.63636363636364,
+      "city_pct": 99.39393939393939
     },
     "Stockholm, SE": {
       "country": "SE",
@@ -1378,8 +1378,8 @@
         "8.231.48.0/20",
         "8.235.0.0/17"
       ],
-      "country_pct": 99.17808219178083,
-      "city_pct": 98.63013698630137
+      "country_pct": 99.72602739726028,
+      "city_pct": 99.54337899543378
     },
     "Tokyo, JP": {
       "country": "JP",
@@ -27136,9 +27136,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "GB",
+          "city": "London",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "GB",
@@ -27207,8 +27207,8 @@
         },
         "dbip": {
           "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "city": "The Dalles",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "US",
@@ -27241,9 +27241,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "NL",
+          "city": "Groningen",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "NL",
@@ -27276,9 +27276,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "DE",
@@ -27311,9 +27311,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "SG",
+          "city": "Singapore",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "SG",
@@ -27346,9 +27346,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "SG",
+          "city": "Singapore",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "SG",
@@ -27381,9 +27381,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "MX",
+          "city": "Quer\u00e9taro City",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "MX",
@@ -27416,9 +27416,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "KR",
+          "city": "Yongsan-dong",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "KR",
@@ -27451,9 +27451,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-07T04:00:03Z"
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "CA",
@@ -30076,9 +30076,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "GB",
+          "city": "London",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "GB",
@@ -30147,8 +30147,8 @@
         },
         "dbip": {
           "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "city": "The Dalles",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "US",
@@ -30181,9 +30181,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "NL",
+          "city": "Groningen",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "NL",
@@ -30216,9 +30216,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "DE",
@@ -30251,9 +30251,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "SG",
+          "city": "Singapore",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "SG",
@@ -30286,9 +30286,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "MX",
+          "city": "Quer\u00e9taro City",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "MX",
@@ -30321,9 +30321,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-07T04:00:03Z"
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "CA",
@@ -30356,9 +30356,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "KR",
+          "city": "Yongsan-dong",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "KR",
@@ -42117,8 +42117,8 @@
         },
         "dbip": {
           "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-03T04:51:21Z"
+          "city": "Washington D.C.",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "US",
@@ -42151,14 +42151,14 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-13T04:30:01Z"
+          "country": "BE",
+          "city": "Brussels",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-11-13T04:30:01Z"
+          "changed_at": "2026-12-02T00:12:45Z"
         }
       }
     },
@@ -42681,9 +42681,9 @@
           "changed_at": "2026-11-02T03:47:11Z"
         },
         "iplocate": {
-          "country": "BR",
+          "country": "SG",
           "city": "",
-          "changed_at": "2026-10-13T04:53:24Z"
+          "changed_at": "2026-12-02T00:12:45Z"
         }
       }
     },
@@ -42716,9 +42716,9 @@
           "changed_at": "2026-11-02T03:47:11Z"
         },
         "iplocate": {
-          "country": "BR",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-10-10T03:44:05Z"
+          "changed_at": "2026-12-02T00:12:45Z"
         }
       }
     },
@@ -42886,9 +42886,9 @@
           "changed_at": "2026-11-15T04:11:00Z"
         },
         "dbip": {
-          "country": "US",
-          "city": "Mountain View",
-          "changed_at": "2026-11-01T03:41:25Z"
+          "country": "IN",
+          "city": "New Delhi",
+          "changed_at": "2026-12-02T00:12:45Z"
         },
         "iplocate": {
           "country": "IN",
@@ -42961,9 +42961,9 @@
           "changed_at": "2026-11-02T03:47:11Z"
         },
         "iplocate": {
-          "country": "BR",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-10-25T02:38:38Z"
+          "changed_at": "2026-12-02T00:12:45Z"
         }
       }
     },
@@ -44711,9 +44711,9 @@
           "changed_at": "2026-06-24T00:33:42Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "DE",
           "city": "",
-          "changed_at": "2026-06-24T00:33:42Z"
+          "changed_at": "2026-12-02T00:12:45Z"
         }
       }
     },
@@ -44746,9 +44746,9 @@
           "changed_at": "2026-06-24T00:33:42Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-06-24T00:33:42Z"
+          "changed_at": "2026-12-02T00:12:45Z"
         }
       }
     },
