@@ -368,6 +368,8 @@
         "9.246.149.0/24",
         "9.246.150.0/24",
         "9.246.151.0/24",
+        "9.246.208.0/24",
+        "9.246.209.0/24",
         "9.246.38.0/24",
         "9.246.39.0/24",
         "9.246.68.0/24",
@@ -377,8 +379,8 @@
         "9.246.72.0/24",
         "9.246.73.0/24"
       ],
-      "country_pct": 96.66666666666667,
-      "city_pct": 96.5909090909091
+      "country_pct": 90.625,
+      "city_pct": 92.3913043478261
     },
     "Adilabad, IN": {
       "country": "IN",
@@ -42879,6 +42881,8 @@
         "179.238.169.0/24",
         "179.238.170.0/24",
         "179.238.171.0/24",
+        "179.238.190.0/24",
+        "179.238.191.0/24",
         "179.238.34.0/24",
         "179.238.35.0/24",
         "179.238.36.0/24",
@@ -42911,8 +42915,8 @@
         "98.97.129.0/25",
         "98.97.129.128/25"
       ],
-      "country_pct": 94.48275862068965,
-      "city_pct": 94.04761904761905
+      "country_pct": 94.6067415730337,
+      "city_pct": 94.140625
     },
     "Santiago Papasquiaro, MX": {
       "country": "MX",
@@ -43782,7 +43786,7 @@
         "9.161.193.0/25",
         "9.161.193.128/25"
       ],
-      "country_pct": 60.0,
+      "country_pct": 64.28571428571429,
       "city_pct": 41.17647058823529
     },
     "Sept-Iles, CA": {
@@ -55202,6 +55206,8 @@
     "179.238.188.0/24",
     "179.238.189.0/24",
     "179.238.19.0/24",
+    "179.238.190.0/24",
+    "179.238.191.0/24",
     "179.238.2.0/24",
     "179.238.20.0/24",
     "179.238.21.0/24",
@@ -66791,6 +66797,8 @@
     "9.246.205.0/24",
     "9.246.206.0/24",
     "9.246.207.0/24",
+    "9.246.208.0/24",
+    "9.246.209.0/24",
     "9.246.21.0/24",
     "9.246.22.0/24",
     "9.246.23.0/24",
@@ -67119,6 +67127,8 @@
     "9.246.149.0/24": true,
     "9.246.150.0/24": true,
     "9.246.151.0/24": true,
+    "9.246.208.0/24": true,
+    "9.246.209.0/24": true,
     "145.224.98.0/24": true,
     "145.224.99.0/24": true,
     "145.224.126.0/24": true,
@@ -68354,8 +68364,8 @@
     "179.65.41.0/24": false,
     "179.65.42.0/24": false,
     "179.65.43.0/24": false,
-    "179.65.44.0/24": false,
-    "179.65.45.0/24": false,
+    "179.65.44.0/24": true,
+    "179.65.45.0/24": true,
     "179.65.46.0/24": true,
     "179.65.47.0/24": true,
     "2406:2d40:cc00::/38": false,
@@ -70747,6 +70757,8 @@
     "179.238.169.0/24": true,
     "179.238.170.0/24": true,
     "179.238.171.0/24": true,
+    "179.238.190.0/24": true,
+    "179.238.191.0/24": true,
     "2803:9810:1800::/38": true,
     "2803:9810:3000::/40": true,
     "2803:9810:3200::/40": true,
@@ -90841,6 +90853,76 @@
           "country": "BG",
           "city": "",
           "changed_at": "2026-10-22T02:47:54Z"
+        }
+      }
+    },
+    "9.246.208.0/24": {
+      "geofeed_values": {
+        "country": "YE",
+        "subdivision": "YE-AD",
+        "city": "Aden"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        }
+      }
+    },
+    "9.246.209.0/24": {
+      "geofeed_values": {
+        "country": "YE",
+        "subdivision": "YE-AD",
+        "city": "Aden"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
         }
       }
     },
@@ -184924,6 +185006,76 @@
         }
       }
     },
+    "179.238.190.0/24": {
+      "geofeed_values": {
+        "country": "CL",
+        "subdivision": "CL-RM",
+        "city": "Santiago"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        }
+      }
+    },
+    "179.238.191.0/24": {
+      "geofeed_values": {
+        "country": "CL",
+        "subdivision": "CL-RM",
+        "city": "Santiago"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-03T00:15:16Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-03T00:15:16Z"
+        }
+      }
+    },
     "188.92.248.0/24": {
       "geofeed_values": {
         "country": "FR",
@@ -192968,9 +193120,9 @@
           "changed_at": "2026-12-02T00:13:03Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "KR",
           "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "changed_at": "2026-12-03T00:15:16Z"
         }
       }
     },
@@ -193003,9 +193155,9 @@
           "changed_at": "2026-12-02T00:13:03Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "KR",
           "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "changed_at": "2026-12-03T00:15:16Z"
         }
       }
     },
@@ -309518,9 +309670,9 @@
           "changed_at": "2026-12-02T00:13:03Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "KR",
           "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "changed_at": "2026-12-03T00:15:16Z"
         }
       }
     },
