@@ -379,7 +379,7 @@
         "9.246.72.0/24",
         "9.246.73.0/24"
       ],
-      "country_pct": 90.625,
+      "country_pct": 93.125,
       "city_pct": 92.3913043478261
     },
     "Adilabad, IN": {
@@ -43786,7 +43786,7 @@
         "9.161.193.0/25",
         "9.161.193.128/25"
       ],
-      "country_pct": 64.28571428571429,
+      "country_pct": 68.57142857142857,
       "city_pct": 41.17647058823529
     },
     "Sept-Iles, CA": {
@@ -53010,12 +53010,10 @@
         "69.195.183.176/29",
         "69.195.183.184/31",
         "9.246.128.0/24",
-        "9.246.129.0/24",
-        "9.246.174.0/24",
-        "9.246.175.0/24"
+        "9.246.129.0/24"
       ],
-      "country_pct": 87.77777777777777,
-      "city_pct": 86.0
+      "country_pct": 86.25,
+      "city_pct": 84.0909090909091
     },
     "Zamboanga, PH": {
       "country": "PH",
@@ -66759,8 +66757,6 @@
     "9.246.171.0/24",
     "9.246.172.0/24",
     "9.246.173.0/24",
-    "9.246.174.0/24",
-    "9.246.175.0/24",
     "9.246.176.0/24",
     "9.246.177.0/24",
     "9.246.178.0/24",
@@ -68352,8 +68348,8 @@
     "168.140.241.0/24": true,
     "2406:2d40:b000::/38": true,
     "2605:59c0:503c::/48": true,
-    "179.65.32.0/24": false,
-    "179.65.33.0/24": false,
+    "179.65.32.0/24": true,
+    "179.65.33.0/24": true,
     "179.65.34.0/24": false,
     "179.65.35.0/24": false,
     "179.65.36.0/24": false,
@@ -68362,10 +68358,10 @@
     "179.65.39.0/24": false,
     "179.65.40.0/24": false,
     "179.65.41.0/24": false,
-    "179.65.42.0/24": false,
-    "179.65.43.0/24": false,
-    "179.65.44.0/24": true,
-    "179.65.45.0/24": true,
+    "179.65.42.0/24": true,
+    "179.65.43.0/24": true,
+    "179.65.44.0/24": false,
+    "179.65.45.0/24": false,
     "179.65.46.0/24": true,
     "179.65.47.0/24": true,
     "2406:2d40:cc00::/38": false,
@@ -71335,8 +71331,6 @@
     "2a0d:3344:6e00::/40": true,
     "9.246.128.0/24": true,
     "9.246.129.0/24": true,
-    "9.246.174.0/24": true,
-    "9.246.175.0/24": true,
     "150.228.2.0/24": true,
     "150.228.3.0/24": true,
     "2a0d:3344:6300::/40": true,
@@ -89666,76 +89660,6 @@
         }
       }
     },
-    "9.246.174.0/24": {
-      "geofeed_values": {
-        "country": "HR",
-        "subdivision": "HR-21",
-        "city": "Zagreb"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "HR",
-          "city": "Zagreb",
-          "changed_at": "2026-09-30T03:23:04Z"
-        },
-        "ipinfo": {
-          "country": "HR",
-          "city": "",
-          "changed_at": "2026-09-30T03:23:04Z"
-        },
-        "ip2location": {
-          "country": "HR",
-          "city": "Zagreb",
-          "changed_at": "2026-10-01T03:29:14Z"
-        },
-        "dbip": {
-          "country": "HR",
-          "city": "Zagreb",
-          "changed_at": "2026-10-02T03:30:15Z"
-        },
-        "iplocate": {
-          "country": "HR",
-          "city": "",
-          "changed_at": "2026-10-01T03:29:14Z"
-        }
-      }
-    },
-    "9.246.175.0/24": {
-      "geofeed_values": {
-        "country": "HR",
-        "subdivision": "HR-21",
-        "city": "Zagreb"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "HR",
-          "city": "Zagreb",
-          "changed_at": "2026-09-30T03:23:04Z"
-        },
-        "ipinfo": {
-          "country": "HR",
-          "city": "",
-          "changed_at": "2026-09-30T03:23:04Z"
-        },
-        "ip2location": {
-          "country": "HR",
-          "city": "Zagreb",
-          "changed_at": "2026-10-01T03:29:14Z"
-        },
-        "dbip": {
-          "country": "HR",
-          "city": "Zagreb",
-          "changed_at": "2026-10-02T03:30:15Z"
-        },
-        "iplocate": {
-          "country": "HR",
-          "city": "",
-          "changed_at": "2026-10-01T03:29:14Z"
-        }
-      }
-    },
     "9.246.176.0/24": {
       "geofeed_values": {
         "country": "BG",
@@ -90870,9 +90794,9 @@
           "changed_at": "2026-12-03T00:15:16Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "YE",
           "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "changed_at": "2026-12-04T00:14:56Z"
         },
         "ip2location": {
           "country": "US",
@@ -90885,9 +90809,9 @@
           "changed_at": "2026-12-03T00:15:16Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "YE",
           "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "changed_at": "2026-12-04T00:14:56Z"
         }
       }
     },
@@ -90905,9 +90829,9 @@
           "changed_at": "2026-12-03T00:15:16Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "YE",
           "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "changed_at": "2026-12-04T00:14:56Z"
         },
         "ip2location": {
           "country": "US",
@@ -90920,9 +90844,9 @@
           "changed_at": "2026-12-03T00:15:16Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "YE",
           "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "changed_at": "2026-12-04T00:14:56Z"
         }
       }
     },
@@ -193105,9 +193029,9 @@
           "changed_at": "2026-12-02T00:13:03Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "KR",
           "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "changed_at": "2026-12-04T00:14:56Z"
         },
         "ip2location": {
           "country": "US",
@@ -193140,9 +193064,9 @@
           "changed_at": "2026-12-02T00:13:03Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "KR",
           "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "changed_at": "2026-12-04T00:14:56Z"
         },
         "ip2location": {
           "country": "US",
@@ -309655,9 +309579,9 @@
           "changed_at": "2026-12-02T00:13:03Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "KR",
           "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "changed_at": "2026-12-04T00:14:56Z"
         },
         "ip2location": {
           "country": "US",

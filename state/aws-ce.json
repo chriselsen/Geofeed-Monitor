@@ -764,6 +764,8 @@
         "2600:f0fb:c800::/48",
         "2600:f0fb:c801::/48",
         "2600:f0fb:c805::/48",
+        "2600:f0fb:c807::/48",
+        "2600:f0fb:c808::/48",
         "2600:f0fb:c900:1000::/52",
         "2600:f0fb:c900:2000::/52",
         "2600:f0fb:c900:7000::/52",
@@ -1520,8 +1522,8 @@
         "99.83.106.0/24",
         "99.83.110.0/24"
       ],
-      "country_pct": 99.10266159695817,
-      "city_pct": 87.34312416555407
+      "country_pct": 99.10402429764616,
+      "city_pct": 87.2499333155508
     },
     "Athens, GR": {
       "country": "GR",
@@ -5866,6 +5868,7 @@
         "15.232.0.0/16",
         "15.232.192.0/22",
         "15.233.0.0/16",
+        "15.233.42.0/23",
         "150.222.49.128/27",
         "150.222.49.160/27",
         "150.222.49.96/27",
@@ -5964,8 +5967,8 @@
         "99.78.238.255/32",
         "99.78.240.0/20"
       ],
-      "country_pct": 89.48905109489051,
-      "city_pct": 88.3419689119171
+      "country_pct": 89.56521739130436,
+      "city_pct": 88.4318766066838
     },
     "Kansas City, US": {
       "country": "US",
@@ -11245,7 +11248,7 @@
         "99.82.170.0/24",
         "99.83.84.0/22"
       ],
-      "country_pct": 91.66257969592938,
+      "country_pct": 91.71162334477685,
       "city_pct": 60.55508830950378
     },
     "Trenton, US": {
@@ -13484,6 +13487,7 @@
     "15.232.0.0/16",
     "15.232.192.0/22",
     "15.233.0.0/16",
+    "15.233.42.0/23",
     "15.236.0.0/15",
     "15.236.155.192/26",
     "15.236.231.0/26",
@@ -17441,6 +17445,8 @@
     "2600:f0fb:c804::/48",
     "2600:f0fb:c805::/48",
     "2600:f0fb:c806::/48",
+    "2600:f0fb:c807::/48",
+    "2600:f0fb:c808::/48",
     "2600:f0fb:c900:1000::/52",
     "2600:f0fb:c900:2000::/52",
     "2600:f0fb:c900:3000::/52",
@@ -23627,10 +23633,12 @@
     "2600:f0f0:e0f::/48": true,
     "2600:1f01:4940::/47": true,
     "2600:1f25:8000::/36": true,
+    "2600:f0fb:c807::/48": true,
     "2600:1f01:4804::/47": true,
     "2600:f0fb:c007::/48": true,
     "2600:1f01:493e::/47": true,
     "2600:1f2c:c000::/36": true,
+    "2600:f0fb:c808::/48": true,
     "2600:1f6a:9800::/46": true,
     "2600:1f2b:4000::/36": true,
     "2600:f0f0:701::/48": true,
@@ -26110,6 +26118,7 @@
     "99.77.237.0/24": true,
     "15.177.92.0/24": true,
     "108.136.151.0/24": true,
+    "15.233.42.0/23": true,
     "43.218.156.0/24": true,
     "43.218.158.0/23": true,
     "43.218.160.0/22": true,
@@ -159155,6 +159164,41 @@
         }
       }
     },
+    "15.233.42.0/23": {
+      "geofeed_values": {
+        "country": "ID",
+        "subdivision": "ID-JK",
+        "city": "Jakarta"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "ipinfo": {
+          "country": "ID",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "ip2location": {
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "dbip": {
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "iplocate": {
+          "country": "ID",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
+        }
+      }
+    },
     "43.218.156.0/24": {
       "geofeed_values": {
         "country": "ID",
@@ -210074,9 +210118,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "iplocate": {
-          "country": "FR",
+          "country": "JP",
           "city": "",
-          "changed_at": "2026-11-29T00:12:04Z"
+          "changed_at": "2026-12-04T00:14:49Z"
         }
       }
     },
@@ -409440,6 +409484,41 @@
         }
       }
     },
+    "2600:f0fb:c807::/48": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-VA",
+        "city": "Ashburn"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "New York",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
+        }
+      }
+    },
     "2600:1f01:4804::/47": {
       "geofeed_values": {
         "country": "US",
@@ -409612,6 +409691,41 @@
           "country": "US",
           "city": "",
           "changed_at": "2026-06-15T23:49:38Z"
+        }
+      }
+    },
+    "2600:f0fb:c808::/48": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-VA",
+        "city": "Ashburn"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "New York",
+          "changed_at": "2026-12-04T00:14:49Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-04T00:14:49Z"
         }
       }
     },
