@@ -14,8 +14,8 @@
       "prefixes": [
         "2602:fb2a:d0::/46"
       ],
-      "country_pct": 80.0,
-      "city_pct": 100.0
+      "country_pct": 60.0,
+      "city_pct": 66.66666666666666
     },
     "Boardman, US": {
       "country": "US",
@@ -336,9 +336,9 @@
       "geofeed_changed_at": "2026-06-15T23:49:40Z",
       "providers": {
         "maxmind": {
-          "country": "NZ",
-          "city": "Auckland",
-          "changed_at": "2026-06-15T23:49:40Z"
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-06T00:11:54Z"
         },
         "ipinfo": {
           "country": "DE",

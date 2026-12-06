@@ -802,7 +802,7 @@
         "35.234.240.0/20",
         "35.242.43.0/24"
       ],
-      "country_pct": 100.0,
+      "country_pct": 99.33333333333333,
       "city_pct": 100.0
     },
     "Mumbai, IN": {
@@ -47566,9 +47566,9 @@
           "changed_at": "2026-08-08T01:04:54Z"
         },
         "ipinfo": {
-          "country": "CA",
+          "country": "IE",
           "city": "",
-          "changed_at": "2026-08-05T01:53:18Z"
+          "changed_at": "2026-12-06T00:11:43Z"
         },
         "ip2location": {
           "country": "CA",

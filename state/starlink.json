@@ -379,8 +379,8 @@
         "9.246.72.0/24",
         "9.246.73.0/24"
       ],
-      "country_pct": 93.125,
-      "city_pct": 92.3913043478261
+      "country_pct": 94.375,
+      "city_pct": 92.5531914893617
     },
     "Adilabad, IN": {
       "country": "IN",
@@ -42916,7 +42916,7 @@
         "98.97.129.128/25"
       ],
       "country_pct": 94.6067415730337,
-      "city_pct": 94.140625
+      "city_pct": 94.18604651162791
     },
     "Santiago Papasquiaro, MX": {
       "country": "MX",
@@ -43786,8 +43786,8 @@
         "9.161.193.0/25",
         "9.161.193.128/25"
       ],
-      "country_pct": 68.57142857142857,
-      "city_pct": 41.17647058823529
+      "country_pct": 72.85714285714285,
+      "city_pct": 45.94594594594595
     },
     "Sept-Iles, CA": {
       "country": "CA",
@@ -68356,14 +68356,14 @@
     "179.65.37.0/24": false,
     "179.65.38.0/24": false,
     "179.65.39.0/24": false,
-    "179.65.40.0/24": true,
-    "179.65.41.0/24": true,
-    "179.65.42.0/24": true,
-    "179.65.43.0/24": true,
+    "179.65.40.0/24": false,
+    "179.65.41.0/24": false,
+    "179.65.42.0/24": false,
+    "179.65.43.0/24": false,
     "179.65.44.0/24": false,
     "179.65.45.0/24": false,
-    "179.65.46.0/24": true,
-    "179.65.47.0/24": true,
+    "179.65.46.0/24": false,
+    "179.65.47.0/24": false,
     "2406:2d40:cc00::/38": false,
     "9.161.137.0/24": true,
     "9.161.138.0/24": true,
@@ -90789,9 +90789,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "country": "YE",
+          "city": "Aden",
+          "changed_at": "2026-12-06T00:12:02Z"
         },
         "ipinfo": {
           "country": "YE",
@@ -90824,9 +90824,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "country": "YE",
+          "city": "Aden",
+          "changed_at": "2026-12-06T00:12:02Z"
         },
         "ipinfo": {
           "country": "YE",
@@ -184940,8 +184940,8 @@
       "providers": {
         "maxmind": {
           "country": "CL",
-          "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "city": "Santiago",
+          "changed_at": "2026-12-06T00:12:02Z"
         },
         "ipinfo": {
           "country": "CL",
@@ -184975,8 +184975,8 @@
       "providers": {
         "maxmind": {
           "country": "CL",
-          "city": "",
-          "changed_at": "2026-12-03T00:15:16Z"
+          "city": "Santiago",
+          "changed_at": "2026-12-06T00:12:02Z"
         },
         "ipinfo": {
           "country": "CL",
@@ -193024,9 +193024,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "country": "KR",
+          "city": "Seoul",
+          "changed_at": "2026-12-06T00:12:02Z"
         },
         "ipinfo": {
           "country": "KR",
@@ -193059,9 +193059,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "country": "KR",
+          "city": "Seoul",
+          "changed_at": "2026-12-06T00:12:02Z"
         },
         "ipinfo": {
           "country": "KR",
@@ -309574,9 +309574,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-02T00:13:03Z"
+          "country": "KR",
+          "city": "Seoul",
+          "changed_at": "2026-12-06T00:12:02Z"
         },
         "ipinfo": {
           "country": "KR",
