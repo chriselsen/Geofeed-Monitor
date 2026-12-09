@@ -297,16 +297,18 @@
         "34.177.48.0/23",
         "34.177.70.0/24",
         "34.183.122.0/24",
+        "34.183.177.0/24",
         "34.183.69.0/24",
         "34.184.119.0/24",
+        "34.184.176.0/24",
         "34.184.68.0/24",
         "34.34.255.0/24",
         "35.252.32.0/19",
         "8.228.192.0/19",
         "8.230.64.0/19"
       ],
-      "country_pct": 96.84210526315789,
-      "city_pct": 94.73684210526315
+      "country_pct": 87.61904761904762,
+      "city_pct": 88.52459016393442
     },
     "Doha, QA": {
       "country": "QA",
@@ -687,6 +689,7 @@
         "34.20.128.0/17",
         "34.34.229.0/24",
         "34.4.192.0/24",
+        "34.4.200.0/21",
         "34.4.28.0/22",
         "34.94.0.0/16",
         "35.215.64.0/18",
@@ -696,8 +699,8 @@
         "35.242.47.0/24",
         "35.243.0.0/21"
       ],
-      "country_pct": 99.25925925925925,
-      "city_pct": 98.76543209876543
+      "country_pct": 99.28571428571429,
+      "city_pct": 96.3855421686747
     },
     "Madrid, ES": {
       "country": "ES",
@@ -802,7 +805,7 @@
         "35.234.240.0/20",
         "35.242.43.0/24"
       ],
-      "country_pct": 99.33333333333333,
+      "country_pct": 100.0,
       "city_pct": 100.0
     },
     "Mumbai, IN": {
@@ -1353,7 +1356,10 @@
         "34.3.96.0/20",
         "34.34.253.0/24",
         "34.4.104.0/21",
+        "34.4.196.0/22",
         "34.4.208.0/20",
+        "34.4.224.0/19",
+        "34.5.0.0/20",
         "34.53.0.0/17",
         "34.82.0.0/15",
         "34.96.52.0/24",
@@ -1378,8 +1384,8 @@
         "8.231.48.0/20",
         "8.235.0.0/17"
       ],
-      "country_pct": 99.72602739726028,
-      "city_pct": 99.54337899543378
+      "country_pct": 99.73684210526315,
+      "city_pct": 96.88888888888889
     },
     "Tokyo, JP": {
       "country": "JP",
@@ -1501,11 +1507,13 @@
         "34.124.52.0/22",
         "34.128.208.0/20",
         "34.158.224.0/20",
+        "34.183.176.0/24",
+        "34.184.175.0/24",
         "34.34.242.0/24",
         "34.4.64.0/20"
       ],
-      "country_pct": 98.46153846153847,
-      "city_pct": 97.43589743589743
+      "country_pct": 85.33333333333334,
+      "city_pct": 88.37209302325581
     },
     "Washington, US": {
       "country": "US",
@@ -1536,11 +1544,13 @@
         "34.182.128.0/17",
         "34.183.12.0/22",
         "34.183.130.0/24",
+        "34.183.175.0/24",
         "34.183.34.0/23",
         "34.183.60.0/24",
         "34.183.68.0/24",
         "34.184.12.0/22",
         "34.184.130.0/24",
+        "34.184.174.0/24",
         "34.184.32.0/23",
         "34.184.59.0/24",
         "34.184.67.0/24",
@@ -1571,8 +1581,8 @@
         "8.234.128.0/17",
         "8.234.2.0/24"
       ],
-      "country_pct": 99.66666666666667,
-      "city_pct": 36.11111111111111
+      "country_pct": 99.67741935483872,
+      "city_pct": 35.32608695652174
     },
     "Zurich, CH": {
       "country": "CH",
@@ -2282,6 +2292,9 @@
     "34.183.171.0/24",
     "34.183.172.0/23",
     "34.183.174.0/24",
+    "34.183.175.0/24",
+    "34.183.176.0/24",
+    "34.183.177.0/24",
     "34.183.2.0/24",
     "34.183.20.128/25",
     "34.183.21.0/24",
@@ -2365,6 +2378,9 @@
     "34.184.170.0/24",
     "34.184.171.0/24",
     "34.184.172.0/23",
+    "34.184.174.0/24",
+    "34.184.175.0/24",
+    "34.184.176.0/24",
     "34.184.2.0/24",
     "34.184.22.0/24",
     "34.184.23.0/24",
@@ -2494,7 +2510,10 @@
     "34.4.128.0/18",
     "34.4.16.0/22",
     "34.4.192.0/24",
+    "34.4.196.0/22",
+    "34.4.200.0/21",
     "34.4.208.0/20",
+    "34.4.224.0/19",
     "34.4.24.0/22",
     "34.4.28.0/22",
     "34.4.32.0/20",
@@ -2513,6 +2532,7 @@
     "34.47.64.0/18",
     "34.48.0.0/16",
     "34.49.0.0/16",
+    "34.5.0.0/20",
     "34.50.0.0/18",
     "34.50.144.0/20",
     "34.50.160.0/19",
@@ -3103,8 +3123,10 @@
     "34.177.70.0/24": true,
     "34.183.69.0/24": true,
     "34.183.122.0/24": true,
+    "34.183.177.0/24": true,
     "34.184.68.0/24": true,
     "34.184.119.0/24": true,
+    "34.184.176.0/24": true,
     "35.252.32.0/19": true,
     "2600:1900:5400::/44": true,
     "2600:1902:1b0::/44": true,
@@ -3371,6 +3393,7 @@
     "34.2.76.0/23": true,
     "34.4.28.0/22": true,
     "34.4.192.0/24": true,
+    "34.4.200.0/21": true,
     "34.20.128.0/17": true,
     "34.34.229.0/24": true,
     "34.94.0.0/16": true,
@@ -3827,7 +3850,10 @@
     "8.235.0.0/17": true,
     "34.3.96.0/20": true,
     "34.4.104.0/21": true,
+    "34.4.196.0/22": true,
     "34.4.208.0/20": true,
+    "34.4.224.0/19": true,
+    "34.5.0.0/20": true,
     "34.11.128.0/17": true,
     "34.19.0.0/17": true,
     "34.34.253.0/24": true,
@@ -3968,6 +3994,8 @@
     "34.124.52.0/22": true,
     "34.128.208.0/20": true,
     "34.158.224.0/20": true,
+    "34.183.176.0/24": true,
+    "34.184.175.0/24": true,
     "179.69.192.0/19": true,
     "2600:1900:4140::/44": true,
     "2600:1902:d0::/44": true,
@@ -4001,11 +4029,13 @@
     "34.183.60.0/24": true,
     "34.183.68.0/24": true,
     "34.183.130.0/24": true,
+    "34.183.175.0/24": true,
     "34.184.12.0/22": true,
     "34.184.32.0/23": true,
     "34.184.59.0/24": true,
     "34.184.67.0/24": true,
     "34.184.130.0/24": true,
+    "34.184.174.0/24": true,
     "34.186.32.0/19": true,
     "34.186.64.0/18": true,
     "35.186.160.0/19": true,
@@ -7407,6 +7437,76 @@
         }
       }
     },
+    "34.4.196.0/22": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OR",
+        "city": "The Dalles"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
+    "34.4.200.0/21": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-CA",
+        "city": "Los Angeles"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
     "34.4.208.0/20": {
       "geofeed_values": {
         "country": "US",
@@ -7439,6 +7539,76 @@
           "country": "US",
           "city": "",
           "changed_at": "2026-09-07T02:14:13Z"
+        }
+      }
+    },
+    "34.4.224.0/19": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OR",
+        "city": "The Dalles"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
+    "34.5.0.0/20": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OR",
+        "city": "The Dalles"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
         }
       }
     },
@@ -27462,6 +27632,111 @@
         }
       }
     },
+    "34.183.175.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-DC",
+        "city": "Washington"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
+    "34.183.176.0/24": {
+      "geofeed_values": {
+        "country": "PL",
+        "subdivision": "PL-WA",
+        "city": "Warsaw"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
+    "34.183.177.0/24": {
+      "geofeed_values": {
+        "country": "SA",
+        "subdivision": "SA-04",
+        "city": "Dammam"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
     "34.184.0.0/24": {
       "geofeed_values": {
         "country": "IT",
@@ -30364,6 +30639,111 @@
           "country": "KR",
           "city": "",
           "changed_at": "2026-11-03T04:51:21Z"
+        }
+      }
+    },
+    "34.184.174.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-DC",
+        "city": "Washington"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
+    "34.184.175.0/24": {
+      "geofeed_values": {
+        "country": "PL",
+        "subdivision": "PL-WA",
+        "city": "Warsaw"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        }
+      }
+    },
+    "34.184.176.0/24": {
+      "geofeed_values": {
+        "country": "SA",
+        "subdivision": "SA-04",
+        "city": "Dammam"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-09T00:10:48Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-09T00:10:48Z"
         }
       }
     },
@@ -47566,9 +47946,9 @@
           "changed_at": "2026-08-08T01:04:54Z"
         },
         "ipinfo": {
-          "country": "IE",
+          "country": "CA",
           "city": "",
-          "changed_at": "2026-12-06T00:11:43Z"
+          "changed_at": "2026-12-09T00:10:48Z"
         },
         "ip2location": {
           "country": "CA",
