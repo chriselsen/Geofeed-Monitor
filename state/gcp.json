@@ -307,7 +307,7 @@
         "8.228.192.0/19",
         "8.230.64.0/19"
       ],
-      "country_pct": 87.61904761904762,
+      "country_pct": 89.52380952380953,
       "city_pct": 88.52459016393442
     },
     "Doha, QA": {
@@ -1512,7 +1512,7 @@
         "34.34.242.0/24",
         "34.4.64.0/20"
       ],
-      "country_pct": 85.33333333333334,
+      "country_pct": 88.0,
       "city_pct": 88.37209302325581
     },
     "Washington, US": {
@@ -27681,9 +27681,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "PL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-10T00:13:12Z"
         },
         "ip2location": {
           "country": "US",
@@ -27716,9 +27716,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "SA",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-10T00:13:12Z"
         },
         "ip2location": {
           "country": "US",
@@ -30691,9 +30691,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "PL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-10T00:13:12Z"
         },
         "ip2location": {
           "country": "US",
@@ -30726,9 +30726,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "SA",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-10T00:13:12Z"
         },
         "ip2location": {
           "country": "US",
