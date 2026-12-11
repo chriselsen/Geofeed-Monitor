@@ -307,7 +307,7 @@
         "8.228.192.0/19",
         "8.230.64.0/19"
       ],
-      "country_pct": 89.52380952380953,
+      "country_pct": 91.42857142857143,
       "city_pct": 88.52459016393442
     },
     "Doha, QA": {
@@ -6191,9 +6191,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ipinfo": {
-          "country": "PL",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-06-15T23:49:26Z"
+          "changed_at": "2026-12-11T00:13:17Z"
         },
         "ip2location": {
           "country": "PL",
@@ -7171,9 +7171,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ipinfo": {
-          "country": "PL",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-06-15T23:49:26Z"
+          "changed_at": "2026-12-11T00:13:17Z"
         },
         "ip2location": {
           "country": "PL",
@@ -27696,9 +27696,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "PL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-11T00:13:17Z"
         }
       }
     },
@@ -27731,9 +27731,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "SA",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-11T00:13:17Z"
         }
       }
     },
@@ -30706,9 +30706,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "PL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-11T00:13:17Z"
         }
       }
     },
@@ -30741,9 +30741,9 @@
           "changed_at": "2026-12-09T00:10:48Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "SA",
           "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "changed_at": "2026-12-11T00:13:17Z"
         }
       }
     },

@@ -1352,7 +1352,7 @@
         "98.64.0.0/16",
         "98.71.128.0/17"
       ],
-      "country_pct": 86.52818991097922,
+      "country_pct": 86.54302670623146,
       "city_pct": 78.8770714815731
     },
     "Athens, GR": {
@@ -4253,7 +4253,7 @@
         "9.160.128.0/18",
         "9.160.192.0/19"
       ],
-      "country_pct": 81.875,
+      "country_pct": 83.125,
       "city_pct": 73.26388888888889
     },
     "Bucharest, RO": {
@@ -5251,7 +5251,7 @@
         "52.239.218.0/23",
         "69.15.2.64/26"
       ],
-      "country_pct": 88.53333333333333,
+      "country_pct": 89.33333333333333,
       "city_pct": 80.44444444444444
     },
     "Canberra, Au": {
@@ -9743,7 +9743,7 @@
         "9.133.0.0/17",
         "9.234.0.0/17"
       ],
-      "country_pct": 96.12143742255267,
+      "country_pct": 96.14622057001239,
       "city_pct": 77.95943708609272
     },
     "Detroit, US": {
@@ -13256,7 +13256,7 @@
         "9.169.0.0/17",
         "91.225.248.0/23"
       ],
-      "country_pct": 97.3534743202417,
+      "country_pct": 97.3655589123867,
       "city_pct": 80.44354838709677
     },
     "Durham, GB": {
@@ -14521,7 +14521,7 @@
         "57.163.58.0/23",
         "57.163.60.0/24"
       ],
-      "country_pct": 86.06060606060606,
+      "country_pct": 86.66666666666667,
       "city_pct": 77.77777777777779
     },
     "Guam, GU": {
@@ -14693,7 +14693,7 @@
         "52.97.132.0/24",
         "64.4.34.0/23"
       ],
-      "country_pct": 79.49044585987262,
+      "country_pct": 80.2547770700637,
       "city_pct": 67.72823779193206
     },
     "Ho Chi Minh, VN": {
@@ -15268,7 +15268,7 @@
         "9.129.241.64/26",
         "9.129.245.192/27"
       ],
-      "country_pct": 80.5940594059406,
+      "country_pct": 82.17821782178217,
       "city_pct": 68.97689768976898
     },
     "Jakarta, ID": {
@@ -15506,7 +15506,7 @@
         "57.150.242.0/23",
         "98.70.128.0/18"
       ],
-      "country_pct": 85.79710144927536,
+      "country_pct": 87.82608695652175,
       "city_pct": 73.30097087378641
     },
     "Johannesburg, ZA": {
@@ -22382,7 +22382,7 @@
         "69.15.49.64/27",
         "70.152.44.0/24"
       ],
-      "country_pct": 85.23076923076923,
+      "country_pct": 85.43589743589743,
       "city_pct": 59.65811965811966
     },
     "Quincy-Moses Lake, US": {
@@ -23506,7 +23506,7 @@
         "9.131.128.0/17",
         "9.132.128.0/17"
       ],
-      "country_pct": 95.9892569382274,
+      "country_pct": 96.00716204118174,
       "city_pct": 0.0
     },
     "Richmond, US": {
@@ -25458,7 +25458,7 @@
         "9.129.57.176/28",
         "9.129.57.96/27"
       ],
-      "country_pct": 96.94290976058932,
+      "country_pct": 96.96746470227133,
       "city_pct": 75.97708205443013
     },
     "San Jose, US": {
@@ -28944,7 +28944,7 @@
         "9.129.57.144/28",
         "9.129.66.0/27"
       ],
-      "country_pct": 90.4830053667263,
+      "country_pct": 90.51878354203936,
       "city_pct": 80.50089445438283
     },
     "Taipei, TW": {
@@ -29467,7 +29467,7 @@
         "69.15.5.64/27",
         "70.152.42.0/24"
       ],
-      "country_pct": 85.94594594594595,
+      "country_pct": 86.40926640926641,
       "city_pct": 77.34877734877735
     },
     "Teterboro, US": {
@@ -88918,9 +88918,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "NL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -224158,9 +224158,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -224193,9 +224193,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -224228,9 +224228,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -224263,9 +224263,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -224298,9 +224298,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -224333,9 +224333,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -347988,9 +347988,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "AU",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -348023,9 +348023,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "AU",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -348058,9 +348058,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "AU",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -387608,9 +387608,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -387643,9 +387643,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -499328,9 +499328,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -569398,9 +569398,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "NL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -581473,9 +581473,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "FI",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -581508,9 +581508,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "FI",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -581543,9 +581543,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "FI",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -581578,9 +581578,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "FI",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -581613,9 +581613,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "FI",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -581648,9 +581648,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "FI",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -599918,9 +599918,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -599953,9 +599953,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -600618,9 +600618,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -600653,9 +600653,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -600688,9 +600688,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -600723,9 +600723,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -600758,9 +600758,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -600793,9 +600793,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -608423,9 +608423,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -608458,9 +608458,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -608493,9 +608493,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -608528,9 +608528,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -608563,9 +608563,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -608598,9 +608598,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -608633,9 +608633,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IN",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -838163,9 +838163,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -838198,9 +838198,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -858358,9 +858358,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -920343,9 +920343,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -920378,9 +920378,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "US",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -1053518,9 +1053518,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "US",
+          "country": "AU",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -1082988,9 +1082988,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -1083198,9 +1083198,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -1083233,9 +1083233,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -1083338,9 +1083338,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -1083443,9 +1083443,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
@@ -1083548,9 +1083548,9 @@
           "changed_at": "2026-12-09T00:10:51Z"
         },
         "iplocate": {
-          "country": "GB",
+          "country": "IL",
           "city": "",
-          "changed_at": "2026-12-09T00:10:51Z"
+          "changed_at": "2026-12-11T00:13:21Z"
         }
       }
     },
