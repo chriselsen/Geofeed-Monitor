@@ -307,8 +307,8 @@
         "8.228.192.0/19",
         "8.230.64.0/19"
       ],
-      "country_pct": 91.42857142857143,
-      "city_pct": 88.52459016393442
+      "country_pct": 93.33333333333333,
+      "city_pct": 88.88888888888889
     },
     "Doha, QA": {
       "country": "QA",
@@ -700,7 +700,7 @@
         "35.243.0.0/21"
       ],
       "country_pct": 99.28571428571429,
-      "city_pct": 96.3855421686747
+      "city_pct": 96.42857142857143
     },
     "Madrid, ES": {
       "country": "ES",
@@ -1385,7 +1385,7 @@
         "8.235.0.0/17"
       ],
       "country_pct": 99.73684210526315,
-      "city_pct": 96.88888888888889
+      "city_pct": 96.9298245614035
     },
     "Tokyo, JP": {
       "country": "JP",
@@ -1512,8 +1512,8 @@
         "34.34.242.0/24",
         "34.4.64.0/20"
       ],
-      "country_pct": 88.0,
-      "city_pct": 88.37209302325581
+      "country_pct": 90.66666666666666,
+      "city_pct": 88.88888888888889
     },
     "Washington, US": {
       "country": "US",
@@ -1582,7 +1582,7 @@
         "8.234.2.0/24"
       ],
       "country_pct": 99.67741935483872,
-      "city_pct": 35.32608695652174
+      "city_pct": 36.02150537634409
     },
     "Zurich, CH": {
       "country": "CH",
@@ -7447,8 +7447,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "city": "The Dalles",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "US",
@@ -7482,8 +7482,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "city": "Los Angeles",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "US",
@@ -7552,8 +7552,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "city": "The Dalles",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "US",
@@ -7587,8 +7587,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "city": "The Dalles",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "US",
@@ -27642,8 +27642,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "city": "Washington",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "US",
@@ -27676,9 +27676,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "country": "PL",
+          "city": "Warsaw",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "PL",
@@ -27711,9 +27711,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "country": "SA",
+          "city": "Dammam",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "SA",
@@ -30652,8 +30652,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "city": "Washington",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "US",
@@ -30686,9 +30686,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "country": "PL",
+          "city": "Warsaw",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "PL",
@@ -30721,9 +30721,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-09T00:10:48Z"
+          "country": "SA",
+          "city": "Dammam",
+          "changed_at": "2026-12-12T00:12:52Z"
         },
         "ipinfo": {
           "country": "SA",
