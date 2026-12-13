@@ -1512,7 +1512,7 @@
         "34.34.242.0/24",
         "34.4.64.0/20"
       ],
-      "country_pct": 90.66666666666666,
+      "country_pct": 93.33333333333333,
       "city_pct": 88.88888888888889
     },
     "Washington, US": {
@@ -6191,9 +6191,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "PL",
           "city": "",
-          "changed_at": "2026-12-11T00:13:17Z"
+          "changed_at": "2026-12-13T00:14:03Z"
         },
         "ip2location": {
           "country": "PL",
@@ -7171,9 +7171,9 @@
           "changed_at": "2026-06-15T23:49:26Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "PL",
           "city": "",
-          "changed_at": "2026-12-11T00:13:17Z"
+          "changed_at": "2026-12-13T00:14:03Z"
         },
         "ip2location": {
           "country": "PL",
