@@ -1522,8 +1522,8 @@
         "99.83.106.0/24",
         "99.83.110.0/24"
       ],
-      "country_pct": 99.10402429764616,
-      "city_pct": 87.17675286590243
+      "country_pct": 99.11921032649961,
+      "city_pct": 87.09677419354838
     },
     "Athens, GR": {
       "country": "GR",
@@ -2924,7 +2924,7 @@
         "99.77.253.0/24",
         "99.78.196.0/22"
       ],
-      "country_pct": 99.2152466367713,
+      "country_pct": 99.26008968609865,
       "city_pct": 45.90163934426229
     },
     "Bogota, CO": {
@@ -3259,7 +3259,7 @@
         "96.0.92.0/23"
       ],
       "country_pct": 100.0,
-      "city_pct": 78.57142857142857
+      "city_pct": 83.92857142857143
     },
     "Columbus, US": {
       "country": "US",
@@ -3455,6 +3455,9 @@
         "16.15.124.0/22",
         "16.15.128.0/22",
         "16.15.132.0/22",
+        "16.15.136.0/22",
+        "16.15.140.0/22",
+        "16.15.144.0/22",
         "16.15.28.0/22",
         "16.152.0.0/16",
         "16.153.0.0/16",
@@ -3972,8 +3975,8 @@
         "99.78.176.0/21",
         "99.78.216.0/22"
       ],
-      "country_pct": 99.32107496463932,
-      "city_pct": 64.74558670820353
+      "country_pct": 99.40845070422534,
+      "city_pct": 64.75155279503106
     },
     "Copenhagen, DK": {
       "country": "DK",
@@ -4035,6 +4038,8 @@
         "15.248.176.0/21",
         "15.248.192.0/31",
         "15.248.192.2/31",
+        "15.248.192.4/32",
+        "15.248.192.5/32",
         "15.248.195.0/24",
         "15.248.198.0/24",
         "150.222.55.192/27",
@@ -4108,8 +4113,8 @@
         "76.223.170.144/28",
         "96.0.96.0/22"
       ],
-      "country_pct": 99.27272727272727,
-      "city_pct": 87.96296296296296
+      "country_pct": 99.28571428571429,
+      "city_pct": 87.5
     },
     "Delhi, IN": {
       "country": "IN",
@@ -4805,8 +4810,8 @@
         "99.83.105.0/24",
         "99.87.32.0/22"
       ],
-      "country_pct": 89.62264150943396,
-      "city_pct": 89.1566265060241
+      "country_pct": 89.39622641509433,
+      "city_pct": 88.75502008032129
     },
     "Frankfurt am Main, DE": {
       "country": "DE",
@@ -5448,8 +5453,8 @@
         "99.83.103.0/24",
         "99.83.99.0/24"
       ],
-      "country_pct": 87.89308176100629,
-      "city_pct": 90.36073329390894
+      "country_pct": 87.86163522012579,
+      "city_pct": 90.30159668835009
     },
     "Hamburg, DE": {
       "country": "DE",
@@ -5651,8 +5656,8 @@
         "99.77.241.0/24",
         "99.83.96.0/24"
       ],
-      "country_pct": 95.07803121248499,
-      "city_pct": 94.36325678496868
+      "country_pct": 94.3577430972389,
+      "city_pct": 93.1106471816284
     },
     "Honolulu, US": {
       "country": "US",
@@ -5682,7 +5687,7 @@
         "72.41.0.0/20"
       ],
       "country_pct": 100.0,
-      "city_pct": 89.47368421052632
+      "city_pct": 94.73684210526315
     },
     "Hyderabad, IN": {
       "country": "IN",
@@ -5982,8 +5987,8 @@
         "99.78.238.255/32",
         "99.78.240.0/20"
       ],
-      "country_pct": 89.56521739130436,
-      "city_pct": 88.4318766066838
+      "country_pct": 89.71014492753623,
+      "city_pct": 88.68894601542416
     },
     "Kansas City, US": {
       "country": "US",
@@ -6590,8 +6595,8 @@
         "99.77.249.0/24",
         "99.82.169.0/24"
       ],
-      "country_pct": 86.89156626506023,
-      "city_pct": 81.39145012573344
+      "country_pct": 86.93975903614458,
+      "city_pct": 81.47527242246437
     },
     "Los Angeles, US": {
       "country": "US",
@@ -6613,7 +6618,7 @@
         "70.224.192.0/18"
       ],
       "country_pct": 100.0,
-      "city_pct": 93.18181818181817
+      "city_pct": 95.45454545454545
     },
     "Manchester, GB": {
       "country": "GB",
@@ -6756,8 +6761,8 @@
         "70.232.88.0/22",
         "99.151.72.0/21"
       ],
-      "country_pct": 92.98831385642737,
-      "city_pct": 90.46242774566474
+      "country_pct": 93.48914858096829,
+      "city_pct": 91.61849710982659
     },
     "Miami, US": {
       "country": "US",
@@ -6784,7 +6789,7 @@
         "96.0.100.0/23"
       ],
       "country_pct": 100.0,
-      "city_pct": 90.0
+      "city_pct": 95.0
     },
     "Milan, IT": {
       "country": "IT",
@@ -7317,8 +7322,8 @@
         "99.79.34.0/23",
         "99.82.174.0/24"
       ],
-      "country_pct": 93.85767790262173,
-      "city_pct": 81.71206225680933
+      "country_pct": 94.08239700374533,
+      "city_pct": 82.10116731517509
     },
     "Mumbai, IN": {
       "country": "IN",
@@ -7637,8 +7642,8 @@
         "99.83.72.0/22",
         "99.83.76.0/22"
       ],
-      "country_pct": 91.04859335038363,
-      "city_pct": 87.91208791208791
+      "country_pct": 90.92071611253198,
+      "city_pct": 87.6923076923077
     },
     "Munich, DE": {
       "country": "DE",
@@ -7864,8 +7869,8 @@
         "99.77.243.0/24",
         "99.83.100.0/24"
       ],
-      "country_pct": 93.83938393839384,
-      "city_pct": 92.8436911487759
+      "country_pct": 93.94939493949394,
+      "city_pct": 93.03201506591337
     },
     "Paris, FR": {
       "country": "FR",
@@ -8102,8 +8107,8 @@
         "99.77.248.0/24",
         "99.82.161.0/24"
       ],
-      "country_pct": 90.64935064935065,
-      "city_pct": 87.22139673105498
+      "country_pct": 90.38961038961038,
+      "city_pct": 86.77563150074295
     },
     "Perth, AU": {
       "country": "AU",
@@ -8128,7 +8133,7 @@
         "96.0.104.0/22"
       ],
       "country_pct": 100.0,
-      "city_pct": 79.16666666666666
+      "city_pct": 83.33333333333334
     },
     "Phoenix, US": {
       "country": "US",
@@ -8342,8 +8347,8 @@
         "52.94.250.160/28",
         "76.223.170.112/28"
       ],
-      "country_pct": 90.85714285714286,
-      "city_pct": 87.08133971291866
+      "country_pct": 90.0,
+      "city_pct": 85.64593301435407
     },
     "San Francisco, US": {
       "country": "US",
@@ -8938,8 +8943,8 @@
         "99.83.97.0/24",
         "99.83.98.0/24"
       ],
-      "country_pct": 99.28692699490662,
-      "city_pct": 23.500309214594928
+      "country_pct": 99.38879456706282,
+      "city_pct": 23.809523809523807
     },
     "Santiago, CL": {
       "country": "CL",
@@ -9023,8 +9028,8 @@
         "96.0.48.0/21",
         "96.0.56.0/22"
       ],
-      "country_pct": 91.02564102564102,
-      "city_pct": 87.28070175438597
+      "country_pct": 92.05128205128204,
+      "city_pct": 89.03508771929825
     },
     "Sao Paulo, BR": {
       "country": "BR",
@@ -9634,8 +9639,8 @@
         "99.78.188.0/22",
         "99.82.168.0/24"
       ],
-      "country_pct": 93.10344827586206,
-      "city_pct": 31.31578947368421
+      "country_pct": 93.25337331334332,
+      "city_pct": 31.57894736842105
     },
     "Singapore, SG": {
       "country": "SG",
@@ -10061,8 +10066,8 @@
         "99.83.104.0/24",
         "99.87.0.0/22"
       ],
-      "country_pct": 91.22974261201145,
-      "city_pct": 89.61794019933555
+      "country_pct": 91.3250714966635,
+      "city_pct": 89.78405315614619
     },
     "Stockholm, SE": {
       "country": "SE",
@@ -10652,8 +10657,8 @@
         "99.83.120.0/22",
         "99.83.80.0/22"
       ],
-      "country_pct": 90.59316956261235,
-      "city_pct": 87.70833333333333
+      "country_pct": 90.77291791491912,
+      "city_pct": 88.02083333333334
     },
     "Taipei, TW": {
       "country": "TW",
@@ -11293,8 +11298,8 @@
         "99.82.170.0/24",
         "99.83.84.0/22"
       ],
-      "country_pct": 91.8097106424718,
-      "city_pct": 60.55508830950378
+      "country_pct": 91.71162334477685,
+      "city_pct": 60.38687973086627
     },
     "Trenton, US": {
       "country": "US",
@@ -11774,8 +11779,8 @@
         "70.232.96.0/20",
         "99.151.80.0/21"
       ],
-      "country_pct": 93.46153846153847,
-      "city_pct": 94.31438127090301
+      "country_pct": 92.88461538461539,
+      "city_pct": 93.31103678929766
     }
   },
   "prefixes": [
@@ -13599,6 +13604,8 @@
     "15.248.184.0/21",
     "15.248.192.0/31",
     "15.248.192.2/31",
+    "15.248.192.4/32",
+    "15.248.192.5/32",
     "15.248.193.0/31",
     "15.248.194.0/24",
     "15.248.195.0/24",
@@ -14256,6 +14263,9 @@
     "16.15.124.0/22",
     "16.15.128.0/22",
     "16.15.132.0/22",
+    "16.15.136.0/22",
+    "16.15.140.0/22",
+    "16.15.144.0/22",
     "16.15.156.0/22",
     "16.15.16.0/22",
     "16.15.160.0/22",
@@ -24859,6 +24869,7 @@
     "75.3.128.0/18": true,
     "108.175.52.0/22": true,
     "3.3.28.0/22": true,
+    "16.15.140.0/22": true,
     "52.95.24.0/22": true,
     "108.175.60.0/22": true,
     "16.15.124.0/22": true,
@@ -24929,6 +24940,7 @@
     "99.150.0.0/21": true,
     "1.178.8.0/24": true,
     "3.16.0.0/14": true,
+    "16.15.136.0/22": true,
     "35.50.144.0/24": true,
     "52.95.16.0/21": true,
     "202.174.132.0/22": true,
@@ -24950,6 +24962,7 @@
     "3.20.0.0/14": true,
     "52.219.228.0/22": true,
     "103.14.4.0/23": true,
+    "16.15.144.0/22": true,
     "40.235.192.0/18": true,
     "64.252.77.0/24": true,
     "16.66.0.0/16": true,
@@ -30428,9 +30441,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -33228,9 +33241,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Sydney",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "AU",
@@ -34558,9 +34571,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -35153,9 +35166,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Sydney",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "AU",
@@ -35923,9 +35936,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Sydney",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "AU",
@@ -44918,9 +44931,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -45478,9 +45491,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -45828,9 +45841,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -45863,9 +45876,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -47859,8 +47872,8 @@
         },
         "ip2location": {
           "country": "AU",
-          "city": "Sydney",
-          "changed_at": "2026-06-15T23:49:38Z"
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "SG",
@@ -52023,9 +52036,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -58778,9 +58791,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -60458,9 +60471,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -60773,9 +60786,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -70258,9 +70271,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IE",
@@ -70713,9 +70726,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -72603,9 +72616,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -73058,9 +73071,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -79708,9 +79721,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -79743,9 +79756,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -79953,9 +79966,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "CH",
-          "city": "Zurich",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Melbourne",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "BR",
@@ -80023,9 +80036,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -83173,9 +83186,9 @@
           "changed_at": "2026-12-06T00:11:51Z"
         },
         "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-05T00:11:08Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -83558,9 +83571,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IL",
@@ -83908,9 +83921,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IL",
@@ -84083,9 +84096,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IL",
@@ -86078,9 +86091,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -92413,9 +92426,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -106098,9 +106111,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "DE",
-          "city": "Frankfurt am Main",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "DE",
@@ -109108,9 +109121,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -123983,9 +123996,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -128883,9 +128896,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "FR",
-          "city": "Paris",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "FR",
@@ -129233,9 +129246,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -130808,9 +130821,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "FR",
-          "city": "Paris",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "Columbus",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "FR",
@@ -131123,9 +131136,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "FR",
-          "city": "Paris",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "Columbus",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "FR",
@@ -138193,9 +138206,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "GB",
+          "city": "London",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IE",
@@ -143408,9 +143421,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -152298,9 +152311,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Sydney",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "HK",
@@ -152858,9 +152871,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -153453,9 +153466,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Sydney",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "HK",
@@ -153593,9 +153606,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Sydney",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "HK",
@@ -153628,9 +153641,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-01T03:41:35Z"
+          "country": "KR",
+          "city": "Seoul",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "HK",
@@ -153768,9 +153781,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-01T03:41:35Z"
+          "country": "KR",
+          "city": "Seoul",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "HK",
@@ -158878,9 +158891,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -162518,9 +162531,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IE",
@@ -165738,9 +165751,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-11-01T03:41:35Z"
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IE",
@@ -165948,9 +165961,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -166718,9 +166731,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-11-01T03:41:35Z"
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IE",
@@ -167103,9 +167116,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "GB",
+          "city": "London",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IE",
@@ -169273,9 +169286,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-11-01T03:41:35Z"
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IE",
@@ -181383,9 +181396,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -186283,9 +186296,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -187228,9 +187241,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IN",
-          "city": "Mumbai",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -189643,9 +189656,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IN",
-          "city": "Mumbai",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -196713,9 +196726,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -204693,9 +204706,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -210713,9 +210726,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -211028,9 +211041,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "JP",
-          "city": "Tokyo",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "SG",
+          "city": "Singapore",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "JP",
@@ -212218,9 +212231,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "JP",
-          "city": "Tokyo",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "SG",
+          "city": "Singapore",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "JP",
@@ -224783,9 +224796,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -227548,9 +227561,9 @@
           "changed_at": "2026-12-13T00:14:10Z"
         },
         "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-12T00:13:01Z"
+          "country": "JP",
+          "city": "Osaka",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -229753,9 +229766,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-01T03:41:35Z"
+          "country": "KR",
+          "city": "Seoul",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "HK",
@@ -229893,9 +229906,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-01T03:41:35Z"
+          "country": "KR",
+          "city": "Seoul",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "HK",
@@ -233043,9 +233056,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -249493,9 +249506,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IL",
@@ -249528,9 +249541,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IL",
@@ -249738,9 +249751,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "IL",
@@ -251733,9 +251746,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -261113,9 +261126,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "country": "AU",
+          "city": "Sydney",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "AU",
@@ -261148,9 +261161,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -263598,9 +263611,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "JP",
-          "city": "Tokyo",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "SG",
+          "city": "Singapore",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "SG",
@@ -265768,9 +265781,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "JP",
-          "city": "Tokyo",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "SG",
+          "city": "Singapore",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "SG",
@@ -282429,8 +282442,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-09T00:10:56Z"
+          "city": "Los Angeles",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -284388,9 +284401,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -286489,8 +286502,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -287608,9 +287621,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "DE",
-          "city": "Frankfurt am Main",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -295378,9 +295391,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "DE",
-          "city": "Frankfurt am Main",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -296919,8 +296932,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -303954,8 +303967,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-08T00:11:10Z"
+          "city": "Miami",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -304304,8 +304317,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-08T00:11:10Z"
+          "city": "Miami",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -304374,8 +304387,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-04T00:14:49Z"
+          "city": "Miami",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -305179,8 +305192,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-08T00:11:10Z"
+          "city": "Chicago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -305564,8 +305577,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-08T00:11:10Z"
+          "city": "Chicago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -305739,8 +305752,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-04T00:14:49Z"
+          "city": "Chicago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -306999,8 +307012,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-10T00:13:27Z"
+          "city": "New York City",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -307069,8 +307082,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-05T00:11:08Z"
+          "city": "New York City",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -307104,8 +307117,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-08T00:11:10Z"
+          "city": "New York City",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -308363,9 +308376,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -311806,6 +311819,41 @@
           "country": "US",
           "city": "",
           "changed_at": "2026-06-15T23:49:38Z"
+        }
+      }
+    },
+    "16.15.140.0/22": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OH",
+        "city": "Columbus"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
         }
       }
     },
@@ -316553,9 +316601,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "FR",
-          "city": "Paris",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "Columbus",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "FR",
@@ -317441,6 +317489,41 @@
           "country": "US",
           "city": "",
           "changed_at": "2026-06-15T23:49:38Z"
+        }
+      }
+    },
+    "16.15.136.0/22": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OH",
+        "city": "Columbus"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
         }
       }
     },
@@ -318969,8 +319052,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-02T00:12:54Z"
+          "city": "Columbus",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -319016,6 +319099,41 @@
           "country": "US",
           "city": "",
           "changed_at": "2026-06-15T23:49:38Z"
+        }
+      }
+    },
+    "16.15.144.0/22": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OH",
+        "city": "Columbus"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
         }
       }
     },
@@ -319633,9 +319751,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -320823,9 +320941,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "FR",
-          "city": "Paris",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "Columbus",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "FR",
@@ -326599,8 +326717,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-11T00:13:26Z"
+          "city": "Columbus",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
@@ -333074,8 +333192,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Portland",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -340598,9 +340716,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -340879,8 +340997,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Portland",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -341403,9 +341521,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -341789,8 +341907,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-05T00:11:08Z"
+          "city": "Portland",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -364189,8 +364307,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-09-15T02:49:30Z"
+          "city": "Philadelphia",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -364764,6 +364882,41 @@
         }
       }
     },
+    "15.248.192.4/32": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-TX",
+        "city": "Dallas"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Dallas (Dallas International District)",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        }
+      }
+    },
     "15.248.167.6/32": {
       "geofeed_values": {
         "country": "US",
@@ -364993,9 +365146,9 @@
           "changed_at": "2026-07-07T02:28:08Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -365168,9 +365321,9 @@
           "changed_at": "2026-07-07T02:28:08Z"
         },
         "ip2location": {
-          "country": "SA",
-          "city": "Riyadh",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -366021,6 +366174,41 @@
           "country": "US",
           "city": "",
           "changed_at": "2026-11-11T04:02:13Z"
+        }
+      }
+    },
+    "15.248.192.5/32": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-TX",
+        "city": "Dallas"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Dallas (Dallas International District)",
+          "changed_at": "2026-12-15T00:12:59Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-15T00:12:59Z"
         }
       }
     },
@@ -368424,8 +368612,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-11T00:13:26Z"
+          "city": "Houston",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -368529,8 +368717,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-10T00:13:27Z"
+          "city": "Houston",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -370524,8 +370712,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -376509,8 +376697,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-06-15T23:49:38Z"
+          "city": "Fairless Hills",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -379239,8 +379427,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -380779,8 +380967,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-11-15T04:11:11Z"
+          "city": "Seattle",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -383894,8 +384082,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Ashburn",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -386518,9 +386706,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "IE",
-          "city": "Dublin",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "US",
+          "city": "San Francisco",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -387744,8 +387932,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-08T00:11:10Z"
+          "city": "Ashburn",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -413749,8 +413937,8 @@
         },
         "ip2location": {
           "country": "US",
-          "city": "Naperville",
-          "changed_at": "2026-12-09T00:10:56Z"
+          "city": "Ashburn",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "US",
@@ -415988,9 +416176,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ip2location": {
-          "country": "HK",
-          "city": "Hong Kong",
-          "changed_at": "2026-12-01T00:14:29Z"
+          "country": "ID",
+          "city": "Jakarta",
+          "changed_at": "2026-12-15T00:12:59Z"
         },
         "dbip": {
           "country": "CA",
