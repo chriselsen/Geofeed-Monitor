@@ -115,6 +115,8 @@
         "34.157.160.0/22",
         "34.157.32.0/22",
         "34.162.0.0/16",
+        "34.183.184.0/21",
+        "34.184.184.0/21",
         "34.186.224.0/19",
         "34.34.241.0/24",
         "34.4.102.0/23",
@@ -124,8 +126,8 @@
         "8.234.4.0/22",
         "8.237.160.0/19"
       ],
-      "country_pct": 99.0909090909091,
-      "city_pct": 98.48484848484848
+      "country_pct": 99.16666666666667,
+      "city_pct": 92.85714285714286
     },
     "Council Bluffs, US": {
       "country": "US",
@@ -195,12 +197,14 @@
         "34.177.52.0/22",
         "34.183.144.0/20",
         "34.183.16.0/22",
+        "34.183.192.0/20",
         "34.183.40.0/21",
         "34.183.52.0/22",
         "34.183.76.0/22",
         "34.183.96.0/21",
         "34.184.144.0/20",
         "34.184.16.0/22",
+        "34.184.192.0/20",
         "34.184.40.0/21",
         "34.184.48.0/22",
         "34.184.76.0/22",
@@ -248,8 +252,8 @@
         "8.34.216.0/22",
         "8.35.192.0/21"
       ],
-      "country_pct": 99.82905982905983,
-      "city_pct": 99.71509971509973
+      "country_pct": 99.83193277310924,
+      "city_pct": 98.59154929577466
     },
     "Dallas, US": {
       "country": "US",
@@ -903,11 +907,13 @@
         "34.148.0.0/16",
         "34.152.72.0/21",
         "34.177.40.0/21",
+        "34.183.178.0/24",
         "34.183.33.0/24",
         "34.183.4.0/23",
         "34.183.56.0/23",
         "34.183.81.0/24",
         "34.183.88.0/21",
+        "34.184.177.0/24",
         "34.184.34.0/24",
         "34.184.4.0/23",
         "34.184.56.0/23",
@@ -938,8 +944,8 @@
         "35.242.0.0/20",
         "35.243.128.0/17"
       ],
-      "country_pct": 99.62264150943396,
-      "city_pct": 67.9245283018868
+      "country_pct": 99.63636363636364,
+      "city_pct": 66.25766871165644
     },
     "Osaka, JP": {
       "country": "JP",
@@ -2295,6 +2301,9 @@
     "34.183.175.0/24",
     "34.183.176.0/24",
     "34.183.177.0/24",
+    "34.183.178.0/24",
+    "34.183.184.0/21",
+    "34.183.192.0/20",
     "34.183.2.0/24",
     "34.183.20.128/25",
     "34.183.21.0/24",
@@ -2381,6 +2390,9 @@
     "34.184.174.0/24",
     "34.184.175.0/24",
     "34.184.176.0/24",
+    "34.184.177.0/24",
+    "34.184.184.0/21",
+    "34.184.192.0/20",
     "34.184.2.0/24",
     "34.184.22.0/24",
     "34.184.23.0/24",
@@ -2970,6 +2982,8 @@
     "34.157.32.0/22": true,
     "34.157.160.0/22": true,
     "34.162.0.0/16": true,
+    "34.183.184.0/21": true,
+    "34.184.184.0/21": true,
     "34.186.224.0/19": true,
     "136.79.128.0/17": true,
     "136.83.0.0/18": true,
@@ -3026,12 +3040,14 @@
     "34.183.76.0/22": true,
     "34.183.96.0/21": true,
     "34.183.144.0/20": true,
+    "34.183.192.0/20": true,
     "34.184.16.0/22": true,
     "34.184.40.0/21": true,
     "34.184.48.0/22": true,
     "34.184.76.0/22": true,
     "34.184.96.0/21": true,
     "34.184.144.0/20": true,
+    "34.184.192.0/20": true,
     "35.184.0.0/16": true,
     "35.188.0.0/17": true,
     "35.188.128.0/18": true,
@@ -3563,11 +3579,13 @@
     "34.183.56.0/23": true,
     "34.183.81.0/24": true,
     "34.183.88.0/21": true,
+    "34.183.178.0/24": true,
     "34.184.4.0/23": true,
     "34.184.34.0/24": true,
     "34.184.56.0/23": true,
     "34.184.80.0/24": true,
     "34.184.88.0/21": true,
+    "34.184.177.0/24": true,
     "35.185.0.0/17": true,
     "35.190.128.0/18": true,
     "35.196.0.0/16": true,
@@ -27737,6 +27755,111 @@
         }
       }
     },
+    "34.183.178.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-SC",
+        "city": "North Charleston"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        }
+      }
+    },
+    "34.183.184.0/21": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OH",
+        "city": "Columbus"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        }
+      }
+    },
+    "34.183.192.0/20": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-IA",
+        "city": "Council Bluffs"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        }
+      }
+    },
     "34.184.0.0/24": {
       "geofeed_values": {
         "country": "IT",
@@ -30744,6 +30867,111 @@
           "country": "SA",
           "city": "",
           "changed_at": "2026-12-11T00:13:17Z"
+        }
+      }
+    },
+    "34.184.177.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-SC",
+        "city": "North Charleston"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        }
+      }
+    },
+    "34.184.184.0/21": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OH",
+        "city": "Columbus"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        }
+      }
+    },
+    "34.184.192.0/20": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-IA",
+        "city": "Council Bluffs"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Mountain View",
+          "changed_at": "2026-12-16T00:11:53Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-16T00:11:53Z"
         }
       }
     },
