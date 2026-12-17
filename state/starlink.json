@@ -2328,6 +2328,10 @@
         "148.222.129.0/24",
         "148.227.110.0/24",
         "148.227.111.0/24",
+        "179.238.192.0/24",
+        "179.238.193.0/24",
+        "179.238.194.0/24",
+        "179.238.195.0/24",
         "179.238.98.0/24",
         "179.238.99.0/24",
         "198.54.100.74/32",
@@ -2339,14 +2343,15 @@
         "2803:9810:4100::/40",
         "2803:9810:4700::/40",
         "2803:9810:4f00::/40",
+        "2803:9810:8800::/38",
         "2803:9810:c400::/40",
         "69.195.181.238/31",
         "69.195.181.240/31",
         "74.245.59.0/24",
         "74.245.60.0/24"
       ],
-      "country_pct": 80.9090909090909,
-      "city_pct": 76.27118644067797
+      "country_pct": 69.62962962962963,
+      "city_pct": 65.21739130434783
     },
     "Atafu, TK": {
       "country": "TK",
@@ -7053,6 +7058,8 @@
         "179.238.163.0/24",
         "179.238.184.0/24",
         "179.238.185.0/24",
+        "179.238.198.0/24",
+        "179.238.199.0/24",
         "179.238.40.0/24",
         "179.238.41.0/24",
         "179.238.42.0/24",
@@ -7088,6 +7095,7 @@
         "2803:9810:3e00::/40",
         "2803:9810:4400::/40",
         "2803:9810:5400::/40",
+        "2803:9810:5700::/40",
         "2803:9810:5900::/40",
         "2803:9810:8000::/38",
         "2803:9810:8400::/40",
@@ -7110,8 +7118,8 @@
         "98.97.148.0/24",
         "98.97.149.0/24"
       ],
-      "country_pct": 95.57142857142857,
-      "city_pct": 64.03940886699507
+      "country_pct": 93.84615384615384,
+      "city_pct": 63.10679611650486
     },
     "Buffalo, US": {
       "country": "US",
@@ -42911,14 +42919,17 @@
         "149.19.171.0/24",
         "179.238.136.0/24",
         "179.238.137.0/24",
+        "179.238.196.0/24",
+        "179.238.197.0/24",
         "179.60.174.0/24",
         "179.60.175.0/24",
         "2803:9810:3300::/40",
         "2803:9810:3600::/40",
-        "2803:9810:3700::/40"
+        "2803:9810:3700::/40",
+        "2803:9810:5800::/40"
       ],
-      "country_pct": 100.0,
-      "city_pct": 100.0
+      "country_pct": 81.42857142857143,
+      "city_pct": 84.61538461538461
     },
     "Santa Cruz do Sul, BR": {
       "country": "BR",
@@ -43997,7 +44008,10 @@
         "150.228.147.0/24",
         "153.67.238.0/24",
         "153.67.239.0/24",
+        "179.65.106.0/24",
+        "179.65.107.0/24",
         "2406:2d40:3100::/40",
+        "2406:2d40:5000::/38",
         "2605:59c0:5056::/48",
         "2605:59c0:505b::/48",
         "2605:59c7:a000:18ed::/64",
@@ -44013,8 +44027,8 @@
         "9.161.193.0/25",
         "9.161.193.128/25"
       ],
-      "country_pct": 77.89473684210526,
-      "city_pct": 57.692307692307686
+      "country_pct": 70.0,
+      "city_pct": 51.724137931034484
     },
     "Sept-Iles, CA": {
       "country": "CA",
@@ -55561,6 +55575,14 @@
     "179.238.19.0/24",
     "179.238.190.0/24",
     "179.238.191.0/24",
+    "179.238.192.0/24",
+    "179.238.193.0/24",
+    "179.238.194.0/24",
+    "179.238.195.0/24",
+    "179.238.196.0/24",
+    "179.238.197.0/24",
+    "179.238.198.0/24",
+    "179.238.199.0/24",
     "179.238.2.0/24",
     "179.238.20.0/24",
     "179.238.21.0/24",
@@ -55790,6 +55812,8 @@
     "179.65.10.0/24",
     "179.65.104.0/24",
     "179.65.105.0/24",
+    "179.65.106.0/24",
+    "179.65.107.0/24",
     "179.65.108.0/24",
     "179.65.109.0/24",
     "179.65.11.0/24",
@@ -56377,6 +56401,7 @@
     "2406:2d40:4b00::/40",
     "2406:2d40:4c00::/40",
     "2406:2d40:4d00::/40",
+    "2406:2d40:5000::/38",
     "2406:2d40:5800::/40",
     "2406:2d40:5900::/40",
     "2406:2d40:5a00::/40",
@@ -64026,6 +64051,8 @@
     "2803:9810:5400::/40",
     "2803:9810:5500::/40",
     "2803:9810:5600::/40",
+    "2803:9810:5700::/40",
+    "2803:9810:5800::/40",
     "2803:9810:5900::/40",
     "2803:9810:5a00::/40",
     "2803:9810:5b00::/40",
@@ -64051,6 +64078,7 @@
     "2803:9810:8500::/40",
     "2803:9810:8600::/40",
     "2803:9810:8700::/40",
+    "2803:9810:8800::/38",
     "2803:9810::/38",
     "2803:9810:a000::/40",
     "2803:9810:a100::/40",
@@ -67796,6 +67824,11 @@
     "148.227.111.0/24": true,
     "179.238.98.0/24": true,
     "179.238.99.0/24": true,
+    "179.238.192.0/24": true,
+    "179.238.193.0/24": true,
+    "179.238.194.0/24": true,
+    "179.238.195.0/24": true,
+    "2803:9810:8800::/38": false,
     "2803:9810:4100::/40": true,
     "2803:9810:4700::/40": true,
     "2803:9810:4f00::/40": true,
@@ -68399,6 +68432,8 @@
     "179.238.163.0/24": true,
     "179.238.184.0/24": true,
     "179.238.185.0/24": true,
+    "179.238.198.0/24": true,
+    "179.238.199.0/24": true,
     "200.189.18.0/24": true,
     "200.189.19.0/24": true,
     "200.189.30.0/24": true,
@@ -68411,6 +68446,7 @@
     "2803:9810:3e00::/40": true,
     "2803:9810:4400::/40": true,
     "2803:9810:5400::/40": true,
+    "2803:9810:5700::/40": true,
     "2803:9810:5900::/40": true,
     "2803:9810:8400::/40": true,
     "2803:9810:8600::/40": true,
@@ -71378,9 +71414,12 @@
     "179.60.175.0/24": true,
     "179.238.136.0/24": true,
     "179.238.137.0/24": true,
+    "179.238.196.0/24": true,
+    "179.238.197.0/24": true,
     "2803:9810:3300::/40": true,
     "2803:9810:3600::/40": true,
     "2803:9810:3700::/40": true,
+    "2803:9810:5800::/40": true,
     "9.161.142.0/24": true,
     "9.161.143.0/24": true,
     "74.244.104.0/24": true,
@@ -71629,9 +71668,12 @@
     "150.228.147.0/24": true,
     "153.67.238.0/24": true,
     "153.67.239.0/24": true,
+    "179.65.106.0/24": false,
+    "179.65.107.0/24": false,
+    "2406:2d40:5000::/38": false,
     "2406:2d40:3100::/40": true,
     "2605:59ca:805e::/47": true,
-    "2605:59c0:5056::/48": true,
+    "2605:59c0:5056::/48": false,
     "2605:59c0:505b::/48": false,
     "2605:59ca:80a9::/48": true,
     "9.246.84.0/24": true,
@@ -180249,6 +180291,76 @@
         }
       }
     },
+    "179.65.106.0/24": {
+      "geofeed_values": {
+        "country": "KR",
+        "subdivision": "KR-11",
+        "city": "Seoul"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "IN",
+          "city": "Mumbai",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "KR",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.65.107.0/24": {
+      "geofeed_values": {
+        "country": "KR",
+        "subdivision": "KR-11",
+        "city": "Seoul"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "IN",
+          "city": "Mumbai",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "KR",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
     "179.65.108.0/24": {
       "geofeed_values": {
         "country": "MY",
@@ -191201,6 +191313,286 @@
           "country": "CL",
           "city": "",
           "changed_at": "2026-12-03T00:15:16Z"
+        }
+      }
+    },
+    "179.238.192.0/24": {
+      "geofeed_values": {
+        "country": "PY",
+        "subdivision": "PY-ASU",
+        "city": "Asuncion"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "PY",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.238.193.0/24": {
+      "geofeed_values": {
+        "country": "PY",
+        "subdivision": "PY-ASU",
+        "city": "Asuncion"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "PY",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.238.194.0/24": {
+      "geofeed_values": {
+        "country": "PY",
+        "subdivision": "PY-ASU",
+        "city": "Asuncion"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "PY",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.238.195.0/24": {
+      "geofeed_values": {
+        "country": "PY",
+        "subdivision": "PY-ASU",
+        "city": "Asuncion"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "PY",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.238.196.0/24": {
+      "geofeed_values": {
+        "country": "BO",
+        "subdivision": "BO-S",
+        "city": "Santa Cruz de la Sierra"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "BO",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.238.197.0/24": {
+      "geofeed_values": {
+        "country": "BO",
+        "subdivision": "BO-S",
+        "city": "Santa Cruz de la Sierra"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "BO",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.238.198.0/24": {
+      "geofeed_values": {
+        "country": "AR",
+        "subdivision": "AR-C",
+        "city": "Buenos Aires"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "AR",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "179.238.199.0/24": {
+      "geofeed_values": {
+        "country": "AR",
+        "subdivision": "AR-C",
+        "city": "Buenos Aires"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "AR",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
         }
       }
     },
@@ -286754,6 +287146,41 @@
         }
       }
     },
+    "2406:2d40:5000::/38": {
+      "geofeed_values": {
+        "country": "KR",
+        "subdivision": "KR-11",
+        "city": "Seoul"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "PH",
+          "city": "Manila",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "KR",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
     "2406:2d40:5c00::/38": {
       "geofeed_values": {
         "country": "KZ",
@@ -288641,6 +289068,41 @@
           "country": "AR",
           "city": "",
           "changed_at": "2026-07-24T02:05:52Z"
+        }
+      }
+    },
+    "2803:9810:8800::/38": {
+      "geofeed_values": {
+        "country": "PY",
+        "subdivision": "PY-ASU",
+        "city": "Asuncion"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "PY",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
         }
       }
     },
@@ -307156,6 +307618,76 @@
           "country": "VE",
           "city": "",
           "changed_at": "2026-06-15T23:49:41Z"
+        }
+      }
+    },
+    "2803:9810:5700::/40": {
+      "geofeed_values": {
+        "country": "AR",
+        "subdivision": "AR-C",
+        "city": "Buenos Aires"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        }
+      }
+    },
+    "2803:9810:5800::/40": {
+      "geofeed_values": {
+        "country": "BO",
+        "subdivision": "BO-S",
+        "city": "Santa Cruz de la Sierra"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-17T00:10:23Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-17T00:10:23Z"
         }
       }
     },
