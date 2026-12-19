@@ -1062,7 +1062,7 @@
         "99.83.110.0/24"
       ],
       "country_pct": 96.1778618732261,
-      "city_pct": 80.21178027796162
+      "city_pct": 80.21832616606021
     },
     "Athens, GR": {
       "country": "GR",
@@ -1137,7 +1137,6 @@
         "16.12.81.0/24",
         "16.12.82.0/23",
         "16.15.8.0/22",
-        "173.82.123.0/24",
         "173.82.125.0/24",
         "173.82.228.0/24",
         "173.82.77.0/24",
@@ -1197,8 +1196,8 @@
         "96.0.72.0/21",
         "96.0.80.0/22"
       ],
-      "country_pct": 93.75,
-      "city_pct": 92.37668161434978
+      "country_pct": 94.45910290237467,
+      "city_pct": 92.76018099547511
     },
     "Bahrain, BH": {
       "country": "BH",
@@ -1367,6 +1366,7 @@
         "16.12.76.0/23",
         "173.82.104.0/24",
         "173.82.226.0/24",
+        "173.82.65.0/24",
         "173.82.67.0/24",
         "173.82.76.0/24",
         "18.97.80.0/20",
@@ -1428,8 +1428,8 @@
         "65.178.0.0/15",
         "76.223.170.64/28"
       ],
-      "country_pct": 92.77389277389277,
-      "city_pct": 90.0398406374502
+      "country_pct": 92.16589861751152,
+      "city_pct": 89.37007874015748
     },
     "Beijing, CN": {
       "country": "CN",
@@ -1533,11 +1533,11 @@
         "15.145.4.0/23",
         "150.222.54.0/26",
         "150.222.54.64/27",
-        "173.82.127.0/24",
         "173.82.129.0/24",
         "173.82.229.0/24",
         "2001:3fc0:800::/40",
         "2001:3fc1:4000::/36",
+        "2001:3fc1:6000::/36",
         "2001:3fc1:8000::/36",
         "2001:3fc2:8000::/36",
         "2001:3fc3:2800::/40",
@@ -1589,6 +1589,7 @@
         "51.0.29.0/28",
         "51.0.29.128/28",
         "51.0.30.0/23",
+        "51.151.0.0/18",
         "51.224.0.0/15",
         "51.72.0.0/15",
         "51.74.0.0/20",
@@ -1597,8 +1598,8 @@
         "51.74.64.0/18",
         "83.118.240.0/21"
       ],
-      "country_pct": 94.5945945945946,
-      "city_pct": 60.98901098901099
+      "country_pct": 95.19999999999999,
+      "city_pct": 60.32608695652174
     },
     "Berwick, US": {
       "country": "US",
@@ -2320,6 +2321,7 @@
         "64.252.65.0/24",
         "64.252.70.0/23",
         "64.252.72.0/23",
+        "64.27.3.0/24",
         "64.66.128.0/23",
         "64.66.130.0/24",
         "64.66.134.0/24",
@@ -2346,8 +2348,8 @@
         "99.77.253.0/24",
         "99.78.196.0/22"
       ],
-      "country_pct": 97.39368998628258,
-      "city_pct": 56.10948191593352
+      "country_pct": 97.3972602739726,
+      "city_pct": 56.07613469985358
     },
     "Bogot\u00e1, CO": {
       "country": "CO",
@@ -3085,7 +3087,7 @@
         "99.78.216.0/22"
       ],
       "country_pct": 96.88073394495413,
-      "city_pct": 76.45650438946528
+      "city_pct": 76.47527910685805
     },
     "Copenhagen, DK": {
       "country": "DK",
@@ -3134,6 +3136,7 @@
         "15.248.167.0/28",
         "15.248.167.16/29",
         "15.248.167.24/30",
+        "15.248.167.28/31",
         "15.248.176.0/21",
         "15.248.192.0/29",
         "15.248.192.8/31",
@@ -3228,8 +3231,8 @@
         "96.0.96.0/22",
         "99.151.185.0/24"
       ],
-      "country_pct": 98.93805309734513,
-      "city_pct": 89.7590361445783
+      "country_pct": 98.94736842105263,
+      "city_pct": 89.55223880597015
     },
     "Delhi, IN": {
       "country": "IN",
@@ -3827,8 +3830,8 @@
         "99.83.105.0/24",
         "99.87.32.0/22"
       ],
-      "country_pct": 83.38530066815146,
-      "city_pct": 75.98760650658404
+      "country_pct": 83.83073496659243,
+      "city_pct": 76.08024691358025
     },
     "Fairless Hills, US": {
       "country": "US",
@@ -4288,7 +4291,7 @@
         "99.83.103.0/24",
         "99.83.99.0/24"
       ],
-      "country_pct": 86.43990929705215,
+      "country_pct": 86.57596371882086,
       "city_pct": 0.0
     },
     "Hamburg, DE": {
@@ -4299,11 +4302,10 @@
         "142.4.160.192/29",
         "15.220.144.0/23",
         "15.220.152.0/21",
-        "173.82.140.0/24",
         "173.82.78.0/24"
       ],
-      "country_pct": 80.0,
-      "city_pct": 78.94736842105263
+      "country_pct": 90.0,
+      "city_pct": 82.35294117647058
     },
     "Hanoi, VN": {
       "country": "VN",
@@ -4854,6 +4856,7 @@
     "Jackson, US": {
       "country": "US",
       "prefixes": [
+        "173.82.86.0/24",
         "2600:1f13:c000::/36",
         "2600:1f18:c000::/36",
         "2600:1f23:c000::/36",
@@ -4865,8 +4868,8 @@
         "75.3.0.0/18",
         "99.150.5.0/24"
       ],
-      "country_pct": 98.0,
-      "city_pct": 63.33333333333333
+      "country_pct": 96.36363636363636,
+      "city_pct": 59.375
     },
     "Jakarta, ID": {
       "country": "ID",
@@ -5064,6 +5067,7 @@
         "16.12.42.0/23",
         "16.12.44.0/24",
         "173.82.224.0/24",
+        "173.82.61.0/24",
         "173.82.63.0/24",
         "18.97.64.0/20",
         "216.244.1.0/24",
@@ -5127,8 +5131,8 @@
         "76.223.170.32/28",
         "99.151.160.0/21"
       ],
-      "country_pct": 88.84297520661157,
-      "city_pct": 82.51748251748252
+      "country_pct": 88.13905930470347,
+      "city_pct": 82.29166666666666
     },
     "Lagos, NG": {
       "country": "NG",
@@ -5516,10 +5520,11 @@
         "52.95.230.0/24",
         "54.115.1.0/24",
         "54.115.180.0/23",
+        "64.27.10.0/24",
         "70.224.192.0/18"
       ],
-      "country_pct": 98.18181818181819,
-      "city_pct": 89.23076923076924
+      "country_pct": 98.26086956521739,
+      "city_pct": 86.56716417910447
     },
     "Manchester, GB": {
       "country": "GB",
@@ -5672,12 +5677,11 @@
         "3.2.2.0/24",
         "3.2.36.80/29",
         "40.163.6.0/24",
-        "54.25.68.0/24",
         "64.187.128.0/20",
         "96.0.100.0/23"
       ],
-      "country_pct": 99.25925925925925,
-      "city_pct": 86.25
+      "country_pct": 99.23076923076923,
+      "city_pct": 88.46153846153845
     },
     "Milan, IT": {
       "country": "IT",
@@ -5902,11 +5906,10 @@
         "15.220.250.0/23",
         "155.146.224.0/20",
         "2600:f0fb:ea00::/40",
-        "54.25.69.0/24",
         "96.0.84.0/22"
       ],
       "country_pct": 100.0,
-      "city_pct": 78.57142857142857
+      "city_pct": 84.61538461538461
     },
     "Montreal, CA": {
       "country": "CA",
@@ -6417,11 +6420,10 @@
         "15.181.160.0/20",
         "15.181.40.0/21",
         "173.82.109.0/24",
-        "2600:f0fb:e600::/40",
-        "54.25.67.0/24"
+        "2600:f0fb:e600::/40"
       ],
       "country_pct": 100.0,
-      "city_pct": 27.27272727272727
+      "city_pct": 30.0
     },
     "Ningxia, CN": {
       "country": "CN",
@@ -6829,11 +6831,10 @@
         "15.181.244.0/24",
         "15.220.248.0/23",
         "2600:f0fb:ec00::/40",
-        "54.25.70.0/24",
         "96.0.104.0/22"
       ],
       "country_pct": 100.0,
-      "city_pct": 76.92307692307693
+      "city_pct": 83.33333333333334
     },
     "Phoenix, US": {
       "country": "US",
@@ -7628,7 +7629,6 @@
         "16.12.0.0/23",
         "16.12.2.0/24",
         "16.214.48.0/22",
-        "173.82.145.0/24",
         "173.82.203.0/24",
         "173.83.213.0/24",
         "177.71.128.0/17",
@@ -7771,8 +7771,8 @@
         "99.77.234.0/24",
         "99.82.164.0/24"
       ],
-      "country_pct": 84.78260869565217,
-      "city_pct": 79.78395061728395
+      "country_pct": 85.1528384279476,
+      "city_pct": 80.03095975232199
     },
     "Seattle, US": {
       "country": "US",
@@ -8235,7 +8235,6 @@
         "54.239.0.96/28",
         "54.240.199.0/24",
         "54.240.226.0/23",
-        "54.25.65.0/24",
         "54.251.0.0/16",
         "54.254.0.0/15",
         "56.10.0.0/15",
@@ -8269,8 +8268,8 @@
         "99.83.104.0/24",
         "99.87.0.0/22"
       ],
-      "country_pct": 87.70566727605119,
-      "city_pct": 81.98903680501175
+      "country_pct": 87.86074209803023,
+      "city_pct": 82.03921568627452
     },
     "South Bend, US": {
       "country": "US",
@@ -8803,7 +8802,6 @@
         "150.222.54.96/27",
         "16.12.78.0/23",
         "16.12.80.0/24",
-        "173.82.107.0/24",
         "173.82.108.0/24",
         "173.82.227.0/24",
         "173.82.97.0/24",
@@ -8863,8 +8861,8 @@
         "63.249.200.0/24",
         "76.223.170.80/28"
       ],
-      "country_pct": 90.33018867924528,
-      "city_pct": 59.83263598326359
+      "country_pct": 91.16945107398568,
+      "city_pct": 60.337552742616026
     },
     "Tampa, US": {
       "country": "US",
@@ -9289,11 +9287,10 @@
         "142.4.162.80/28",
         "142.4.162.96/29",
         "15.220.48.0/21",
-        "15.220.64.0/20",
-        "173.82.146.0/24"
+        "15.220.64.0/20"
       ],
-      "country_pct": 72.0,
-      "city_pct": 58.620689655172406
+      "country_pct": 77.77777777777779,
+      "city_pct": 59.25925925925925
     },
     "Westborough, US": {
       "country": "US",
@@ -11863,6 +11860,7 @@
     "15.248.167.0/28",
     "15.248.167.16/29",
     "15.248.167.24/30",
+    "15.248.167.28/31",
     "15.248.168.0/21",
     "15.248.176.0/21",
     "15.248.184.0/21",
@@ -12489,19 +12487,13 @@
     "172.96.98.0/24",
     "173.82.100.0/23",
     "173.82.104.0/24",
-    "173.82.107.0/24",
     "173.82.108.0/24",
     "173.82.109.0/24",
     "173.82.111.0/24",
     "173.82.116.0/24",
     "173.82.119.0/24",
-    "173.82.123.0/24",
     "173.82.125.0/24",
-    "173.82.127.0/24",
     "173.82.129.0/24",
-    "173.82.140.0/24",
-    "173.82.145.0/24",
-    "173.82.146.0/24",
     "173.82.16.0/24",
     "173.82.186.0/24",
     "173.82.187.0/24",
@@ -12545,7 +12537,9 @@
     "173.82.231.0/24",
     "173.82.255.0/24",
     "173.82.5.0/24",
+    "173.82.61.0/24",
     "173.82.63.0/24",
+    "173.82.65.0/24",
     "173.82.66.0/24",
     "173.82.67.0/24",
     "173.82.71.0/24",
@@ -12558,6 +12552,7 @@
     "173.82.79.0/24",
     "173.82.8.0/24",
     "173.82.83.0/24",
+    "173.82.86.0/24",
     "173.82.9.0/24",
     "173.82.97.0/24",
     "173.82.98.0/23",
@@ -12727,6 +12722,7 @@
     "199.127.232.0/22",
     "2001:3fc0:800::/40",
     "2001:3fc1:4000::/36",
+    "2001:3fc1:6000::/36",
     "2001:3fc1:8000::/36",
     "2001:3fc2:8000::/36",
     "2001:3fc3:2800::/40",
@@ -16852,6 +16848,7 @@
     "51.102.0.0/16",
     "51.112.0.0/16",
     "51.118.0.0/16",
+    "51.151.0.0/18",
     "51.16.0.0/15",
     "51.168.0.0/15",
     "51.20.0.0/15",
@@ -17790,11 +17787,6 @@
     "54.25.12.64/26",
     "54.25.14.0/23",
     "54.25.20.0/24",
-    "54.25.65.0/24",
-    "54.25.67.0/24",
-    "54.25.68.0/24",
-    "54.25.69.0/24",
-    "54.25.70.0/24",
     "54.25.82.0/24",
     "54.250.0.0/16",
     "54.251.0.0/16",
@@ -17935,6 +17927,8 @@
     "64.252.88.0/23",
     "64.252.97.0/24",
     "64.252.98.0/23",
+    "64.27.10.0/24",
+    "64.27.3.0/24",
     "64.37.64.0/18",
     "64.41.0.0/18",
     "64.66.128.0/23",
@@ -18950,8 +18944,7 @@
     "96.0.72.0/21": true,
     "96.0.80.0/22": true,
     "173.82.77.0/24": false,
-    "173.82.123.0/24": false,
-    "173.82.125.0/24": false,
+    "173.82.125.0/24": true,
     "173.82.228.0/24": true,
     "182.24.0.0/14": true,
     "2406:da00:2800::/40": true,
@@ -19110,7 +19103,8 @@
     "64.73.208.0/23": true,
     "65.178.0.0/15": true,
     "136.18.144.0/21": true,
-    "173.82.67.0/24": false,
+    "173.82.65.0/24": false,
+    "173.82.67.0/24": true,
     "173.82.76.0/24": false,
     "173.82.104.0/24": true,
     "173.82.226.0/24": true,
@@ -19238,13 +19232,14 @@
     "51.74.16.0/23": true,
     "51.74.64.0/18": false,
     "51.74.128.0/18": false,
+    "51.151.0.0/18": true,
     "51.224.0.0/15": true,
     "83.118.240.0/21": true,
-    "173.82.127.0/24": false,
     "173.82.129.0/24": true,
     "173.82.229.0/24": false,
     "2001:3fc0:800::/40": true,
     "2001:3fc1:4000::/36": true,
+    "2001:3fc1:6000::/36": true,
     "2001:3fc1:8000::/36": true,
     "2001:3fc2:8000::/36": true,
     "2001:3fc3:800::/40": true,
@@ -19425,6 +19420,7 @@
     "56.136.0.0/15": true,
     "63.249.217.0/24": true,
     "63.249.218.0/23": true,
+    "64.27.3.0/24": false,
     "64.66.128.0/23": true,
     "64.66.130.0/24": true,
     "64.66.134.0/24": true,
@@ -20886,7 +20882,6 @@
     "15.220.144.0/23": true,
     "15.220.152.0/21": true,
     "173.82.78.0/24": false,
-    "173.82.140.0/24": false,
     "45.57.128.0/18": true,
     "99.151.106.0/24": true,
     "2406:da1a:8000::/36": true,
@@ -21248,6 +21243,7 @@
     "2a05:d07f:b000::/40": true,
     "75.3.0.0/18": true,
     "99.150.5.0/24": true,
+    "173.82.86.0/24": false,
     "2600:1f13:c000::/36": true,
     "2600:1f18:c000::/36": true,
     "2600:1f23:c000::/36": true,
@@ -21365,7 +21361,8 @@
     "63.249.174.0/23": true,
     "64.66.157.0/24": true,
     "99.151.160.0/21": true,
-    "173.82.63.0/24": false,
+    "173.82.61.0/24": false,
+    "173.82.63.0/24": true,
     "173.82.224.0/24": true,
     "216.244.1.0/24": true,
     "2406:da00:800::/40": true,
@@ -21605,6 +21602,7 @@
     "52.95.230.0/24": true,
     "54.115.1.0/24": true,
     "54.115.180.0/23": true,
+    "64.27.10.0/24": true,
     "70.224.192.0/18": true,
     "139.56.32.0/23": false,
     "161.188.32.0/20": true,
@@ -21698,7 +21696,6 @@
     "15.220.220.0/23": true,
     "15.220.234.0/23": true,
     "40.163.6.0/24": false,
-    "54.25.68.0/24": false,
     "64.187.128.0/20": true,
     "96.0.100.0/23": true,
     "136.18.132.0/24": true,
@@ -21814,7 +21811,6 @@
     "15.181.48.0/20": true,
     "15.181.249.0/24": true,
     "15.220.250.0/23": true,
-    "54.25.69.0/24": false,
     "96.0.84.0/22": true,
     "139.56.24.0/23": false,
     "155.146.224.0/20": true,
@@ -22140,7 +22136,6 @@
     "13.130.16.0/21": true,
     "15.181.40.0/21": true,
     "15.181.160.0/20": true,
-    "54.25.67.0/24": false,
     "173.82.109.0/24": false,
     "2600:f0fb:e600::/40": true,
     "43.192.0.0/16": true,
@@ -22403,7 +22398,6 @@
     "15.181.242.0/23": true,
     "15.181.244.0/24": true,
     "15.220.248.0/23": true,
-    "54.25.70.0/24": false,
     "96.0.104.0/22": true,
     "2600:f0fb:ec00::/40": true,
     "5.174.80.0/20": true,
@@ -22463,7 +22457,7 @@
     "78.12.0.0/14": true,
     "136.18.152.0/21": true,
     "173.82.5.0/24": false,
-    "173.82.66.0/24": true,
+    "173.82.66.0/24": false,
     "173.82.116.0/24": false,
     "173.82.225.0/24": true,
     "191.166.0.0/16": true,
@@ -22886,7 +22880,6 @@
     "150.222.70.0/24": false,
     "150.222.228.0/24": false,
     "151.148.18.0/24": false,
-    "173.82.145.0/24": false,
     "173.82.203.0/24": true,
     "173.83.213.0/24": true,
     "177.71.128.0/17": true,
@@ -23059,7 +23052,6 @@
     "52.219.180.0/22": true,
     "52.219.184.0/21": true,
     "52.220.0.0/15": true,
-    "54.25.65.0/24": false,
     "54.151.128.0/17": true,
     "54.169.0.0/16": true,
     "54.179.0.0/16": true,
@@ -23584,7 +23576,6 @@
     "63.249.198.0/23": true,
     "63.249.200.0/24": true,
     "173.82.97.0/24": false,
-    "173.82.107.0/24": false,
     "173.82.108.0/24": true,
     "173.82.227.0/24": true,
     "2406:da00:c800::/40": true,
@@ -23916,7 +23907,6 @@
     "13.160.40.0/21": true,
     "15.220.48.0/21": true,
     "15.220.64.0/20": true,
-    "173.82.146.0/24": false,
     "155.146.0.0/20": true,
     "1.178.22.0/24": true,
     "3.2.83.0/24": true,
@@ -37871,9 +37861,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:52Z"
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
           "country": "DE",
@@ -37906,14 +37896,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "country": "IE",
+          "city": "Dublin",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "IE",
           "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ip2location": {
           "country": "US",
@@ -85997,8 +85987,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:52Z"
+          "city": "Boardman",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
           "country": "US",
@@ -86032,8 +86022,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:52Z"
+          "city": "Ashburn",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
           "country": "US",
@@ -117487,6 +117477,41 @@
         }
       }
     },
+    "15.248.167.28/31": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-TX",
+        "city": "Dallas"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Dallas",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        }
+      }
+    },
     "15.248.168.0/21": {
       "geofeed_values": {
         "country": "CL",
@@ -117637,8 +117662,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
+          "city": "Dallas",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
           "country": "US",
@@ -120682,8 +120707,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-15T00:12:49Z"
+          "city": "Columbus",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
           "country": "US",
@@ -127261,14 +127286,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "country": "IE",
+          "city": "Dublin",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "IE",
           "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ip2location": {
           "country": "US",
@@ -127296,14 +127321,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "country": "IE",
+          "city": "Dublin",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "IE",
           "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ip2location": {
           "country": "US",
@@ -142089,6 +142114,41 @@
           "country": "IT",
           "city": "",
           "changed_at": "2026-06-15T23:49:24Z"
+        }
+      }
+    },
+    "51.151.0.0/18": {
+      "geofeed_values": {
+        "country": "DE",
+        "subdivision": "DE-BE",
+        "city": "Berlin"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "DE",
+          "city": "Munich",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "DE",
+          "city": "Munich (Schwabing-Freimann)",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
         }
       }
     },
@@ -166872,181 +166932,6 @@
         }
       }
     },
-    "54.25.65.0/24": {
-      "geofeed_values": {
-        "country": "SG",
-        "subdivision": "SG-01",
-        "city": "Singapore"
-      },
-      "geofeed_changed_at": "2026-12-18T00:10:34Z",
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "SG",
-          "city": "Singapore",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        }
-      }
-    },
-    "54.25.67.0/24": {
-      "geofeed_values": {
-        "country": "US",
-        "subdivision": "US-NY",
-        "city": "New York City"
-      },
-      "geofeed_changed_at": "2026-12-18T00:10:34Z",
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "US",
-          "city": "Chicago",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        }
-      }
-    },
-    "54.25.68.0/24": {
-      "geofeed_values": {
-        "country": "US",
-        "subdivision": "US-FL",
-        "city": "Miami"
-      },
-      "geofeed_changed_at": "2026-12-18T00:10:34Z",
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        }
-      }
-    },
-    "54.25.69.0/24": {
-      "geofeed_values": {
-        "country": "US",
-        "subdivision": "US-MN",
-        "city": "Minneapolis"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "dbip": {
-          "country": "US",
-          "city": "Dallas",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        }
-      }
-    },
-    "54.25.70.0/24": {
-      "geofeed_values": {
-        "country": "US",
-        "subdivision": "US-PA",
-        "city": "Philadelphia"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "US",
-          "city": "New York",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        }
-      }
-    },
     "54.25.82.0/24": {
       "geofeed_values": {
         "country": "US",
@@ -178247,6 +178132,76 @@
         }
       }
     },
+    "64.27.3.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-OR",
+        "city": "Boardman"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Atlanta",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Atlanta (Perimeter Center)",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        }
+      }
+    },
+    "64.27.10.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-CA",
+        "city": "Los Angeles"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Atlanta",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Atlanta (Perimeter Center)",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        }
+      }
+    },
     "64.37.64.0/18": {
       "geofeed_values": {
         "country": "US",
@@ -184801,9 +184756,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:52Z"
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
           "country": "DE",
@@ -184836,14 +184791,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "country": "IE",
+          "city": "Dublin",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "IE",
           "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ip2location": {
           "country": "US",
@@ -214787,6 +214742,41 @@
         }
       }
     },
+    "173.82.61.0/24": {
+      "geofeed_values": {
+        "country": "MY",
+        "subdivision": "MY-14",
+        "city": "Kuala Lumpur"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "MY",
+          "city": "Kuala Lumpur",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        }
+      }
+    },
     "173.82.63.0/24": {
       "geofeed_values": {
         "country": "MY",
@@ -214819,6 +214809,41 @@
           "country": "MY",
           "city": "",
           "changed_at": "2026-06-15T23:49:24Z"
+        }
+      }
+    },
+    "173.82.65.0/24": {
+      "geofeed_values": {
+        "country": "TH",
+        "subdivision": "TH-10",
+        "city": "Bangkok"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "TH",
+          "city": "Bangkok",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "TH",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
         }
       }
     },
@@ -215207,6 +215232,41 @@
         }
       }
     },
+    "173.82.86.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-MS",
+        "city": "Jackson"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        }
+      }
+    },
     "173.82.97.0/24": {
       "geofeed_values": {
         "country": "TW",
@@ -215344,41 +215404,6 @@
           "country": "TH",
           "city": "",
           "changed_at": "2026-06-15T23:49:24Z"
-        }
-      }
-    },
-    "173.82.107.0/24": {
-      "geofeed_values": {
-        "country": "TW",
-        "subdivision": "TW-TPE",
-        "city": "Taipei"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "TW",
-          "city": "Taoyuan",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
         }
       }
     },
@@ -215557,41 +215582,6 @@
         }
       }
     },
-    "173.82.123.0/24": {
-      "geofeed_values": {
-        "country": "NZ",
-        "subdivision": "NZ-AUK",
-        "city": "Auckland"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "ipinfo": {
-          "country": "NZ",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "dbip": {
-          "country": "NZ",
-          "city": "Auckland",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        }
-      }
-    },
     "173.82.125.0/24": {
       "geofeed_values": {
         "country": "NZ",
@@ -215627,41 +215617,6 @@
         }
       }
     },
-    "173.82.127.0/24": {
-      "geofeed_values": {
-        "country": "DE",
-        "subdivision": "DE-BE",
-        "city": "Berlin"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "ipinfo": {
-          "country": "DE",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "dbip": {
-          "country": "CA",
-          "city": "Montreal",
-          "changed_at": "2026-12-18T00:10:34Z"
-        },
-        "iplocate": {
-          "country": "DE",
-          "city": "",
-          "changed_at": "2026-12-18T00:10:34Z"
-        }
-      }
-    },
     "173.82.129.0/24": {
       "geofeed_values": {
         "country": "DE",
@@ -215694,111 +215649,6 @@
           "country": "DE",
           "city": "",
           "changed_at": "2026-10-31T03:35:26Z"
-        }
-      }
-    },
-    "173.82.140.0/24": {
-      "geofeed_values": {
-        "country": "DE",
-        "subdivision": "DE-HH",
-        "city": "Hamburg"
-      },
-      "geofeed_changed_at": "2026-12-18T00:10:34Z",
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "DE",
-          "city": "Hamburg",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        }
-      }
-    },
-    "173.82.145.0/24": {
-      "geofeed_values": {
-        "country": "BR",
-        "subdivision": "BR-SP",
-        "city": "Sao Paulo"
-      },
-      "geofeed_changed_at": null,
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "CA",
-          "city": "Montreal",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        }
-      }
-    },
-    "173.82.146.0/24": {
-      "geofeed_values": {
-        "country": "PL",
-        "subdivision": "PL-14",
-        "city": "Warsaw"
-      },
-      "geofeed_changed_at": "2026-12-18T00:10:34Z",
-      "providers": {
-        "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ipinfo": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "ip2location": {
-          "country": "US",
-          "city": "Seattle",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "dbip": {
-          "country": "PL",
-          "city": "Warsaw",
-          "changed_at": "2026-12-17T00:10:00Z"
-        },
-        "iplocate": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
         }
       }
     },
@@ -223289,6 +223139,41 @@
           "country": "DE",
           "city": "",
           "changed_at": "2026-10-31T03:35:26Z"
+        }
+      }
+    },
+    "2001:3fc1:6000::/36": {
+      "geofeed_values": {
+        "country": "DE",
+        "subdivision": "DE-BE",
+        "city": "Berlin"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ipinfo": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "ip2location": {
+          "country": "DE",
+          "city": "Haus",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "dbip": {
+          "country": "DE",
+          "city": "Potsdam (N\u00f6rdliche Vorstadt)",
+          "changed_at": "2026-12-19T00:09:31Z"
+        },
+        "iplocate": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-19T00:09:31Z"
         }
       }
     },
@@ -255011,9 +254896,9 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:52Z"
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
           "country": "DE",
@@ -255046,14 +254931,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "US",
-          "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "country": "IE",
+          "city": "Dublin",
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "IE",
           "city": "",
-          "changed_at": "2026-12-17T00:10:00Z"
+          "changed_at": "2026-12-19T00:09:31Z"
         },
         "ip2location": {
           "country": "US",

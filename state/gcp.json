@@ -127,7 +127,7 @@
         "8.237.160.0/19"
       ],
       "country_pct": 99.16666666666667,
-      "city_pct": 92.85714285714286
+      "city_pct": 93.05555555555556
     },
     "Council Bluffs, US": {
       "country": "US",
@@ -253,7 +253,7 @@
         "8.35.192.0/21"
       ],
       "country_pct": 99.83193277310924,
-      "city_pct": 98.59154929577466
+      "city_pct": 98.59943977591037
     },
     "Dallas, US": {
       "country": "US",
@@ -945,7 +945,7 @@
         "35.243.128.0/17"
       ],
       "country_pct": 99.63636363636364,
-      "city_pct": 66.25766871165644
+      "city_pct": 66.66666666666666
     },
     "Osaka, JP": {
       "country": "JP",
@@ -27765,8 +27765,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:53Z"
+          "city": "North Charleston",
+          "changed_at": "2026-12-19T00:09:33Z"
         },
         "ipinfo": {
           "country": "US",
@@ -27800,8 +27800,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:53Z"
+          "city": "Columbus",
+          "changed_at": "2026-12-19T00:09:33Z"
         },
         "ipinfo": {
           "country": "US",
@@ -27835,8 +27835,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:53Z"
+          "city": "Council Bluffs",
+          "changed_at": "2026-12-19T00:09:33Z"
         },
         "ipinfo": {
           "country": "US",
@@ -30880,8 +30880,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:53Z"
+          "city": "North Charleston",
+          "changed_at": "2026-12-19T00:09:33Z"
         },
         "ipinfo": {
           "country": "US",
@@ -30915,8 +30915,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:53Z"
+          "city": "Columbus",
+          "changed_at": "2026-12-19T00:09:33Z"
         },
         "ipinfo": {
           "country": "US",
@@ -30950,8 +30950,8 @@
       "providers": {
         "maxmind": {
           "country": "US",
-          "city": "",
-          "changed_at": "2026-12-16T00:11:53Z"
+          "city": "Council Bluffs",
+          "changed_at": "2026-12-19T00:09:33Z"
         },
         "ipinfo": {
           "country": "US",
