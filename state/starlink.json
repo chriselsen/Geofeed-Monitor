@@ -6834,7 +6834,7 @@
         "9.246.92.0/24",
         "9.246.93.0/24"
       ],
-      "country_pct": 76.0,
+      "country_pct": 77.0,
       "city_pct": 69.0909090909091
     },
     "Bryan, US": {
@@ -7120,7 +7120,7 @@
         "98.97.148.0/24",
         "98.97.149.0/24"
       ],
-      "country_pct": 95.27777777777777,
+      "country_pct": 95.41666666666667,
       "city_pct": 63.593380614657214
     },
     "Buffalo, US": {
@@ -13926,7 +13926,7 @@
         "9.246.200.0/24",
         "9.246.201.0/24"
       ],
-      "country_pct": 92.3076923076923,
+      "country_pct": 93.07692307692308,
       "city_pct": 90.9090909090909
     },
     "Dubbo, AU": {
@@ -45172,7 +45172,7 @@
         "9.246.48.0/24",
         "9.246.49.0/24"
       ],
-      "country_pct": 93.17073170731707,
+      "country_pct": 93.65853658536587,
       "city_pct": 90.98360655737704
     },
     "Sokoto, NG": {
@@ -46782,7 +46782,7 @@
         "74.245.218.0/27",
         "9.161.68.0/24"
       ],
-      "country_pct": 92.06349206349206,
+      "country_pct": 92.38095238095238,
       "city_pct": 90.21739130434783
     },
     "Sylacauga, US": {
@@ -50099,7 +50099,7 @@
         "9.246.52.0/24",
         "9.246.53.0/24"
       ],
-      "country_pct": 87.5,
+      "country_pct": 88.75,
       "city_pct": 85.1063829787234
     },
     "Vientiane, LA": {
@@ -319413,9 +319413,9 @@
           "changed_at": "2026-12-19T00:09:50Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "AE",
           "city": "",
-          "changed_at": "2026-12-19T00:09:50Z"
+          "changed_at": "2026-12-20T00:10:33Z"
         },
         "ip2location": {
           "country": "US",
@@ -319448,9 +319448,9 @@
           "changed_at": "2026-12-19T00:09:50Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "AR",
           "city": "",
-          "changed_at": "2026-12-19T00:09:50Z"
+          "changed_at": "2026-12-20T00:10:33Z"
         },
         "ip2location": {
           "country": "US",
@@ -319483,9 +319483,9 @@
           "changed_at": "2026-12-19T00:09:50Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "AT",
           "city": "",
-          "changed_at": "2026-12-19T00:09:50Z"
+          "changed_at": "2026-12-20T00:10:33Z"
         },
         "ip2location": {
           "country": "US",
@@ -319518,9 +319518,9 @@
           "changed_at": "2026-12-19T00:09:50Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "AU",
           "city": "",
-          "changed_at": "2026-12-19T00:09:50Z"
+          "changed_at": "2026-12-20T00:10:33Z"
         },
         "ip2location": {
           "country": "US",
@@ -319553,9 +319553,9 @@
           "changed_at": "2026-12-19T00:09:50Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "BE",
           "city": "",
-          "changed_at": "2026-12-19T00:09:50Z"
+          "changed_at": "2026-12-20T00:10:33Z"
         },
         "ip2location": {
           "country": "US",
@@ -319588,9 +319588,9 @@
           "changed_at": "2026-12-19T00:09:50Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "BG",
           "city": "",
-          "changed_at": "2026-12-19T00:09:50Z"
+          "changed_at": "2026-12-20T00:10:33Z"
         },
         "ip2location": {
           "country": "US",
