@@ -4984,11 +4984,13 @@
         "74.244.109.0/24",
         "9.170.220.0/24",
         "9.170.221.0/24",
+        "9.252.0.0/24",
+        "9.252.1.0/24",
         "98.97.164.0/24",
         "98.97.165.0/24"
       ],
-      "country_pct": 100.0,
-      "city_pct": 94.44444444444444
+      "country_pct": 98.0,
+      "city_pct": 87.93103448275862
     },
     "Binger, US": {
       "country": "US",
@@ -7099,10 +7101,12 @@
         "2803:9810:5400::/40",
         "2803:9810:5700::/40",
         "2803:9810:5900::/40",
+        "2803:9810:6200::/40",
         "2803:9810:8000::/38",
         "2803:9810:8400::/40",
         "2803:9810:8600::/40",
         "2803:9810:8700::/40",
+        "2803:9810:9000::/38",
         "2803:9810:b000::/40",
         "2803:9810:b500::/40",
         "2803:9810:b600::/40",
@@ -7120,8 +7124,8 @@
         "98.97.148.0/24",
         "98.97.149.0/24"
       ],
-      "country_pct": 95.55555555555556,
-      "city_pct": 63.593380614657214
+      "country_pct": 94.24657534246576,
+      "city_pct": 62.997658079625296
     },
     "Buffalo, US": {
       "country": "US",
@@ -16557,6 +16561,7 @@
         "2803:9810:3f00::/40",
         "2803:9810:7000::/40",
         "2803:9810:7200::/40",
+        "2803:9810:8c00::/38",
         "2803:9810:c00::/38",
         "69.195.161.60/30",
         "69.195.161.64/30",
@@ -16567,8 +16572,8 @@
         "74.244.223.0/24",
         "74.245.194.128/27"
       ],
-      "country_pct": 92.96296296296296,
-      "city_pct": 87.9746835443038
+      "country_pct": 91.27272727272727,
+      "city_pct": 86.875
     },
     "Fortuna, US": {
       "country": "US",
@@ -30714,6 +30719,14 @@
         "179.238.181.0/24",
         "179.238.188.0/24",
         "179.238.189.0/24",
+        "179.238.200.0/24",
+        "179.238.201.0/24",
+        "179.238.202.0/24",
+        "179.238.203.0/24",
+        "179.238.204.0/24",
+        "179.238.205.0/24",
+        "179.238.206.0/24",
+        "179.238.207.0/24",
         "179.238.54.0/24",
         "179.238.55.0/24",
         "179.238.56.0/24",
@@ -30772,6 +30785,7 @@
         "2605:59c8:7600::/40",
         "2605:59ca:8080::/46",
         "2803:9810:5e00::/40",
+        "2803:9810:9400::/38",
         "2803:9810::/38",
         "2803:9810:a200::/40",
         "66.9.162.0/24",
@@ -30816,8 +30830,8 @@
         "98.97.6.0/24",
         "98.97.7.0/24"
       ],
-      "country_pct": 98.0246913580247,
-      "city_pct": 96.70781893004116
+      "country_pct": 92.8654970760234,
+      "city_pct": 93.25396825396825
     },
     "Meyersdale, US": {
       "country": "US",
@@ -48152,6 +48166,7 @@
         "153.66.61.0/24",
         "153.66.62.0/24",
         "153.66.63.0/24",
+        "2605:59c0:c000::/40",
         "2605:59c7:a000:12a8::/64",
         "2605:59c7:a000:19a0::/64",
         "2605:59ca:5c00::/40",
@@ -48159,7 +48174,7 @@
         "9.170.203.0/24"
       ],
       "country_pct": 100.0,
-      "city_pct": 94.87179487179486
+      "city_pct": 90.2439024390244
     },
     "Toppenish, US": {
       "country": "US",
@@ -52227,6 +52242,7 @@
         "129.222.115.0/24",
         "143.105.38.0/24",
         "143.105.39.0/24",
+        "2605:59c0:4a00::/40",
         "2605:59c7:a000:1cc::/64",
         "2605:59c7:a000:6ea::/64",
         "2605:59c8:3c00::/40",
@@ -52239,8 +52255,8 @@
         "9.170.136.0/24",
         "9.170.137.0/24"
       ],
-      "country_pct": 90.58823529411765,
-      "city_pct": 84.31372549019608
+      "country_pct": 85.55555555555556,
+      "city_pct": 81.13207547169812
     },
     "Winnsboro, US": {
       "country": "US",
@@ -55591,6 +55607,14 @@
     "179.238.199.0/24",
     "179.238.2.0/24",
     "179.238.20.0/24",
+    "179.238.200.0/24",
+    "179.238.201.0/24",
+    "179.238.202.0/24",
+    "179.238.203.0/24",
+    "179.238.204.0/24",
+    "179.238.205.0/24",
+    "179.238.206.0/24",
+    "179.238.207.0/24",
     "179.238.21.0/24",
     "179.238.22.0/24",
     "179.238.23.0/24",
@@ -56526,6 +56550,7 @@
     "2605:59c0:4400::/38",
     "2605:59c0:4800::/40",
     "2605:59c0:4900::/40",
+    "2605:59c0:4a00::/40",
     "2605:59c0:4b00::/40",
     "2605:59c0:4c00::/38",
     "2605:59c0:5003::/48",
@@ -56717,6 +56742,7 @@
     "2605:59c0:bd00::/40",
     "2605:59c0:be00::/40",
     "2605:59c0:bf00::/40",
+    "2605:59c0:c000::/40",
     "2605:59c0:c00::/40",
     "2605:59c0:d00::/40",
     "2605:59c0:e00::/40",
@@ -64074,6 +64100,7 @@
     "2803:9810:5f00::/40",
     "2803:9810:6000::/40",
     "2803:9810:6100::/40",
+    "2803:9810:6200::/40",
     "2803:9810:6300::/40",
     "2803:9810:6400::/40",
     "2803:9810:6500::/40",
@@ -64091,6 +64118,9 @@
     "2803:9810:8600::/40",
     "2803:9810:8700::/40",
     "2803:9810:8800::/38",
+    "2803:9810:8c00::/38",
+    "2803:9810:9000::/38",
+    "2803:9810:9400::/38",
     "2803:9810::/38",
     "2803:9810:a000::/40",
     "2803:9810:a100::/40",
@@ -67429,6 +67459,8 @@
     "9.246.97.0/24",
     "9.246.98.0/24",
     "9.246.99.0/24",
+    "9.252.0.0/24",
+    "9.252.1.0/24",
     "91.102.181.0/25",
     "91.102.181.128/25",
     "91.102.182.0/24",
@@ -68086,6 +68118,8 @@
     "2605:59ca:8085::/48": true,
     "9.170.220.0/24": true,
     "9.170.221.0/24": true,
+    "9.252.0.0/24": false,
+    "9.252.1.0/24": false,
     "74.244.108.0/24": true,
     "74.244.109.0/24": true,
     "98.97.164.0/24": true,
@@ -68453,6 +68487,7 @@
     "200.189.31.0/24": true,
     "2803:9810:1400::/38": true,
     "2803:9810:8000::/38": true,
+    "2803:9810:9000::/38": true,
     "2803:9810:3800::/40": true,
     "2803:9810:3900::/40": true,
     "2803:9810:3c00::/40": true,
@@ -68461,6 +68496,7 @@
     "2803:9810:5400::/40": true,
     "2803:9810:5700::/40": true,
     "2803:9810:5900::/40": true,
+    "2803:9810:6200::/40": true,
     "2803:9810:8400::/40": true,
     "2803:9810:8600::/40": true,
     "2803:9810:8700::/40": true,
@@ -68967,8 +69003,8 @@
     "74.245.10.0/24": true,
     "179.65.32.0/24": false,
     "179.65.33.0/24": false,
-    "179.65.34.0/24": true,
-    "179.65.35.0/24": true,
+    "179.65.34.0/24": false,
+    "179.65.35.0/24": false,
     "179.65.36.0/24": false,
     "179.65.37.0/24": false,
     "179.65.38.0/24": false,
@@ -68981,8 +69017,8 @@
     "179.65.45.0/24": false,
     "179.65.46.0/24": true,
     "179.65.47.0/24": true,
-    "2406:2d40:cc00::/38": true,
-    "2605:59c0:503d::/48": false,
+    "2406:2d40:cc00::/38": false,
+    "2605:59c0:503d::/48": true,
     "9.161.137.0/24": true,
     "9.161.138.0/24": true,
     "9.161.139.0/24": true,
@@ -69228,6 +69264,7 @@
     "179.238.174.0/24": true,
     "179.238.175.0/24": true,
     "2803:9810:c00::/38": true,
+    "2803:9810:8c00::/38": true,
     "2605:59c8:6900::/40": true,
     "2803:9810:3f00::/40": true,
     "2803:9810:7000::/40": true,
@@ -70436,7 +70473,16 @@
     "179.238.181.0/24": true,
     "179.238.188.0/24": true,
     "179.238.189.0/24": true,
+    "179.238.200.0/24": true,
+    "179.238.201.0/24": true,
+    "179.238.202.0/24": true,
+    "179.238.203.0/24": true,
+    "179.238.204.0/24": true,
+    "179.238.205.0/24": true,
+    "179.238.206.0/24": true,
+    "179.238.207.0/24": true,
     "2803:9810::/38": true,
+    "2803:9810:9400::/38": true,
     "2605:59c0:800::/40": true,
     "2605:59c0:4200::/40": true,
     "2605:59c0:6100::/40": true,
@@ -71919,6 +71965,7 @@
     "153.66.63.0/24": true,
     "153.66.250.0/24": true,
     "153.66.251.0/24": true,
+    "2605:59c0:c000::/40": true,
     "2605:59ca:5c00::/40": true,
     "9.170.48.0/24": true,
     "9.170.49.0/24": true,
@@ -72102,6 +72149,7 @@
     "129.222.115.0/24": true,
     "143.105.38.0/24": true,
     "143.105.39.0/24": true,
+    "2605:59c0:4a00::/40": true,
     "2605:59c8:3c00::/40": true,
     "2605:59ca:1000::/40": true,
     "129.224.202.0/24": true,
@@ -91651,6 +91699,76 @@
           "country": "YE",
           "city": "",
           "changed_at": "2026-12-04T00:14:56Z"
+        }
+      }
+    },
+    "9.252.0.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-MT",
+        "city": "Billings"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Durham",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "9.252.1.0/24": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-MT",
+        "city": "Billings"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Durham",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CA",
+          "city": "Montreal",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
         }
       }
     },
@@ -191614,6 +191732,286 @@
         }
       }
     },
+    "179.238.200.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "179.238.201.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "179.238.202.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "179.238.203.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "179.238.204.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "179.238.205.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "179.238.206.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "179.238.207.0/24": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
     "188.92.248.0/24": {
       "geofeed_values": {
         "country": "FR",
@@ -289124,6 +289522,111 @@
         }
       }
     },
+    "2803:9810:8c00::/38": {
+      "geofeed_values": {
+        "country": "BR",
+        "subdivision": "BR-CE",
+        "city": "Fortaleza"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "2803:9810:9000::/38": {
+      "geofeed_values": {
+        "country": "AR",
+        "subdivision": "AR-C",
+        "city": "Buenos Aires"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
+    "2803:9810:9400::/38": {
+      "geofeed_values": {
+        "country": "MX",
+        "subdivision": "MX-CMX",
+        "city": "Mexico City"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
     "2a0d:3341:a000::/38": {
       "geofeed_values": {
         "country": "SE",
@@ -294934,6 +295437,41 @@
         }
       }
     },
+    "2605:59c0:4a00::/40": {
+      "geofeed_values": {
+        "country": "CA",
+        "subdivision": "CA-MB",
+        "city": "Winnipeg"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "GM",
+          "city": "Banjul",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        }
+      }
+    },
     "2605:59c0:4b00::/40": {
       "geofeed_values": {
         "country": "BZ",
@@ -297941,6 +298479,41 @@
           "country": "VI",
           "city": "",
           "changed_at": "2026-10-11T03:17:11Z"
+        }
+      }
+    },
+    "2605:59c0:c000::/40": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-KS",
+        "city": "Topeka"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Hawthorne",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
         }
       }
     },
@@ -308021,6 +308594,41 @@
           "country": "PE",
           "city": "",
           "changed_at": "2026-06-15T23:49:41Z"
+        }
+      }
+    },
+    "2803:9810:6200::/40": {
+      "geofeed_values": {
+        "country": "AR",
+        "subdivision": "AR-C",
+        "city": "Buenos Aires"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ipinfo": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "ip2location": {
+          "country": "CL",
+          "city": "Santiago",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "dbip": {
+          "country": "CO",
+          "city": "Bogot\u00e1",
+          "changed_at": "2026-12-22T00:10:35Z"
+        },
+        "iplocate": {
+          "country": "CL",
+          "city": "",
+          "changed_at": "2026-12-22T00:10:35Z"
         }
       }
     },
