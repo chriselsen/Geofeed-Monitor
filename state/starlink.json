@@ -7124,8 +7124,8 @@
         "98.97.148.0/24",
         "98.97.149.0/24"
       ],
-      "country_pct": 94.79452054794521,
-      "city_pct": 63.17016317016317
+      "country_pct": 95.2054794520548,
+      "city_pct": 63.25581395348837
     },
     "Buffalo, US": {
       "country": "US",
@@ -16572,8 +16572,8 @@
         "74.244.223.0/24",
         "74.245.194.128/27"
       ],
-      "country_pct": 91.63636363636364,
-      "city_pct": 86.875
+      "country_pct": 92.36363636363636,
+      "city_pct": 86.95652173913044
     },
     "Fortuna, US": {
       "country": "US",
@@ -30830,8 +30830,8 @@
         "98.97.6.0/24",
         "98.97.7.0/24"
       ],
-      "country_pct": 94.85380116959064,
-      "city_pct": 93.359375
+      "country_pct": 96.0233918128655,
+      "city_pct": 93.37231968810916
     },
     "Meyersdale, US": {
       "country": "US",
@@ -52255,7 +52255,7 @@
         "9.170.136.0/24",
         "9.170.137.0/24"
       ],
-      "country_pct": 87.77777777777777,
+      "country_pct": 88.88888888888889,
       "city_pct": 81.48148148148148
     },
     "Winnsboro, US": {
@@ -191746,9 +191746,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -191781,9 +191781,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -191816,9 +191816,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -191851,9 +191851,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -191886,9 +191886,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -191921,9 +191921,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -191956,9 +191956,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -191991,9 +191991,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -289531,14 +289531,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "CL",
-          "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "country": "BR",
+          "city": "Fortaleza",
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "BR",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -289566,14 +289566,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "CL",
-          "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "country": "AR",
+          "city": "Buenos Aires",
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "AR",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -289601,14 +289601,14 @@
       "geofeed_changed_at": null,
       "providers": {
         "maxmind": {
-          "country": "CL",
-          "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "country": "MX",
+          "city": "Mexico City",
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
@@ -295451,9 +295451,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "CA",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "US",
@@ -308611,9 +308611,9 @@
           "changed_at": "2026-12-24T00:10:35Z"
         },
         "ipinfo": {
-          "country": "CL",
+          "country": "AR",
           "city": "",
-          "changed_at": "2026-12-22T00:10:35Z"
+          "changed_at": "2026-12-26T00:09:55Z"
         },
         "ip2location": {
           "country": "CL",
