@@ -1028,6 +1028,8 @@
         "32.203.36.0/23",
         "32.203.38.0/23",
         "32.203.40.0/23",
+        "32.203.44.0/23",
+        "32.203.46.0/23",
         "34.192.0.0/12",
         "34.195.252.0/24",
         "34.224.0.0/12",
@@ -1526,8 +1528,8 @@
         "99.83.106.0/24",
         "99.83.110.0/24"
       ],
-      "country_pct": 99.12187736563209,
-      "city_pct": 87.13108215900026
+      "country_pct": 99.12320483749055,
+      "city_pct": 87.15157950623839
     },
     "Athens, GR": {
       "country": "GR",
@@ -1971,7 +1973,9 @@
         "2001:3fc7:a800::/40",
         "2001:3fc7:c800::/40",
         "2001:3fc7:e800::/40",
+        "2001:3fc7:f200::/40",
         "2001:3fc7:f400::/40",
+        "2001:3fc7:f600::/40",
         "2001:3fc7:f800::/40",
         "2600:f0f3:f010:2c00::/56",
         "35.71.94.0/24",
@@ -2034,8 +2038,8 @@
         "83.118.240.0/21",
         "83.118.240.0/22"
       ],
-      "country_pct": 97.45454545454545,
-      "city_pct": 59.7864768683274
+      "country_pct": 97.5,
+      "city_pct": 58.94736842105262
     },
     "Boardman, US": {
       "country": "US",
@@ -5058,6 +5062,7 @@
         "16.12.32.0/22",
         "16.15.20.0/22",
         "16.214.28.0/22",
+        "16.214.60.0/22",
         "173.83.196.0/23",
         "18.153.0.0/16",
         "18.153.115.128/26",
@@ -5478,8 +5483,8 @@
         "99.83.103.0/24",
         "99.83.99.0/24"
       ],
-      "country_pct": 87.61310452418097,
-      "city_pct": 89.79472140762464
+      "country_pct": 87.4766355140187,
+      "city_pct": 89.68951376684241
     },
     "Hamburg, DE": {
       "country": "DE",
@@ -8292,7 +8297,7 @@
         "78.14.176.0/22",
         "78.15.26.0/23"
       ],
-      "country_pct": 92.52747252747253,
+      "country_pct": 92.3076923076923,
       "city_pct": 0.7604562737642585
     },
     "Reno, US": {
@@ -11546,6 +11551,7 @@
         "150.222.50.96/27",
         "16.15.12.0/22",
         "16.214.24.0/22",
+        "16.214.64.0/22",
         "173.83.223.0/24",
         "18.100.0.0/15",
         "18.100.160.0/24",
@@ -11702,8 +11708,8 @@
         "99.77.55.55/32",
         "99.77.55.56/32"
       ],
-      "country_pct": 96.58823529411765,
-      "city_pct": 49.494949494949495
+      "country_pct": 96.0233918128655,
+      "city_pct": 49.29577464788733
     },
     "Zurich, CH": {
       "country": "CH",
@@ -14424,6 +14430,8 @@
     "16.214.48.0/22",
     "16.214.52.0/22",
     "16.214.56.0/22",
+    "16.214.60.0/22",
+    "16.214.64.0/22",
     "16.214.8.0/22",
     "16.22.0.0/16",
     "16.22.121.0/26",
@@ -15195,7 +15203,9 @@
     "2001:3fc7:a800::/40",
     "2001:3fc7:c800::/40",
     "2001:3fc7:e800::/40",
+    "2001:3fc7:f200::/40",
     "2001:3fc7:f400::/40",
+    "2001:3fc7:f600::/40",
     "2001:3fc7:f800::/40",
     "202.174.132.0/22",
     "203.83.220.0/22",
@@ -19609,6 +19619,8 @@
     "32.203.36.0/23",
     "32.203.38.0/23",
     "32.203.40.0/23",
+    "32.203.44.0/23",
+    "32.203.46.0/23",
     "32.232.0.0/16",
     "32.236.0.0/15",
     "32.236.146.128/25",
@@ -23692,6 +23704,8 @@
     "32.202.234.0/23": true,
     "32.203.38.0/23": true,
     "32.203.40.0/23": true,
+    "32.203.44.0/23": true,
+    "32.203.46.0/23": true,
     "3.218.180.0/22": true,
     "2600:f0f0:2::/48": true,
     "2600:f0fb:c003::/48": true,
@@ -24165,6 +24179,8 @@
     "2001:3fc6:1::/48": true,
     "2001:3fc4:800::/40": true,
     "2001:3fc1:6000::/36": true,
+    "2001:3fc7:f600::/40": true,
+    "2001:3fc7:f200::/40": true,
     "2001:3fc7:5800::/40": true,
     "2001:3fc7:9800::/40": true,
     "2001:3fc7:f400::/40": true,
@@ -25814,6 +25830,7 @@
     "3.120.0.0/14": true,
     "18.198.0.0/15": true,
     "15.230.131.0/24": false,
+    "16.214.60.0/22": true,
     "52.219.218.0/24": true,
     "15.230.80.0/24": false,
     "136.18.3.0/24": true,
@@ -29415,6 +29432,7 @@
     "35.43.0.0/16": true,
     "15.193.148.0/22": true,
     "15.177.97.0/24": true,
+    "16.214.64.0/22": true,
     "52.95.138.0/24": true,
     "89.60.0.0/15": true,
     "35.42.0.0/16": true,
@@ -99118,6 +99136,76 @@
         }
       }
     },
+    "2001:3fc7:f600::/40": {
+      "geofeed_values": {
+        "country": "DE",
+        "subdivision": "DE-BE",
+        "city": "Berlin"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ipinfo": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ip2location": {
+          "country": "DE",
+          "city": "Haus",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "dbip": {
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "iplocate": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        }
+      }
+    },
+    "2001:3fc7:f200::/40": {
+      "geofeed_values": {
+        "country": "DE",
+        "subdivision": "DE-BE",
+        "city": "Berlin"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ipinfo": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ip2location": {
+          "country": "DE",
+          "city": "Haus",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "dbip": {
+          "country": "DE",
+          "city": "Frankfurt am Main",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "iplocate": {
+          "country": "DE",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        }
+      }
+    },
     "2001:3fc7:5800::/40": {
       "geofeed_values": {
         "country": "DE",
@@ -108390,6 +108478,41 @@
           "country": "DE",
           "city": "",
           "changed_at": "2026-06-15T23:49:38Z"
+        }
+      }
+    },
+    "16.214.60.0/22": {
+      "geofeed_values": {
+        "country": "DE",
+        "subdivision": "DE-HE",
+        "city": "Frankfurt am Main"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
         }
       }
     },
@@ -123790,6 +123913,41 @@
           "country": "ES",
           "city": "",
           "changed_at": "2026-06-15T23:49:38Z"
+        }
+      }
+    },
+    "16.214.64.0/22": {
+      "geofeed_values": {
+        "country": "ES",
+        "subdivision": "ES-Z",
+        "city": "Zaragoza"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Seattle",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
         }
       }
     },
@@ -240392,9 +240550,9 @@
           "changed_at": "2026-06-15T23:49:38Z"
         },
         "ipinfo": {
-          "country": "MX",
+          "country": "AE",
           "city": "",
-          "changed_at": "2026-06-15T23:49:38Z"
+          "changed_at": "2026-12-29T00:11:15Z"
         },
         "ip2location": {
           "country": "MX",
@@ -405120,6 +405278,76 @@
           "country": "US",
           "city": "",
           "changed_at": "2026-12-24T00:10:27Z"
+        }
+      }
+    },
+    "32.203.44.0/23": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-VA",
+        "city": "Ashburn"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "Ashburn",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Ashburn",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Ashburn",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        }
+      }
+    },
+    "32.203.46.0/23": {
+      "geofeed_values": {
+        "country": "US",
+        "subdivision": "US-VA",
+        "city": "Ashburn"
+      },
+      "geofeed_changed_at": null,
+      "providers": {
+        "maxmind": {
+          "country": "US",
+          "city": "Ashburn",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ipinfo": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "ip2location": {
+          "country": "US",
+          "city": "Ashburn",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "dbip": {
+          "country": "US",
+          "city": "Ashburn",
+          "changed_at": "2026-12-29T00:11:15Z"
+        },
+        "iplocate": {
+          "country": "US",
+          "city": "",
+          "changed_at": "2026-12-29T00:11:15Z"
         }
       }
     },

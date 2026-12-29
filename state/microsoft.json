@@ -7857,7 +7857,7 @@
         "57.157.112.176/30",
         "57.171.19.0/24"
       ],
-      "country_pct": 86.4367816091954,
+      "country_pct": 86.89655172413792,
       "city_pct": 78.16091954022988
     },
     "Denver, US": {
@@ -9587,7 +9587,7 @@
         "69.15.55.0/27",
         "70.152.231.0/24"
       ],
-      "country_pct": 85.0574712643678,
+      "country_pct": 85.17241379310346,
       "city_pct": 76.81992337164752
     },
     "Dubai, AE": {
@@ -16367,7 +16367,7 @@
         "9.129.58.16/28",
         "9.129.64.128/26"
       ],
-      "country_pct": 85.52715654952077,
+      "country_pct": 85.5591054313099,
       "city_pct": 75.81246670218434
     },
     "Los Angeles, US": {
@@ -21614,7 +21614,7 @@
         "69.15.49.64/27",
         "70.152.44.0/24"
       ],
-      "country_pct": 86.3917525773196,
+      "country_pct": 86.49484536082474,
       "city_pct": 61.512027491408936
     },
     "Quincy-Moses Lake, US": {
@@ -29631,7 +29631,7 @@
         "9.129.58.128/28",
         "9.173.0.0/17"
       ],
-      "country_pct": 84.63157894736842,
+      "country_pct": 84.68421052631578,
       "city_pct": 75.70175438596492
     },
     "Vancouver, CA": {
@@ -342663,9 +342663,9 @@
           "changed_at": "2026-12-26T00:09:39Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "SA",
           "city": "",
-          "changed_at": "2026-12-26T00:09:39Z"
+          "changed_at": "2026-12-29T00:11:12Z"
         },
         "ip2location": {
           "country": "GB",
@@ -343258,9 +343258,9 @@
           "changed_at": "2026-12-26T00:09:39Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "SA",
           "city": "",
-          "changed_at": "2026-12-26T00:09:39Z"
+          "changed_at": "2026-12-29T00:11:12Z"
         },
         "ip2location": {
           "country": "US",
@@ -401813,9 +401813,9 @@
           "changed_at": "2026-12-26T00:09:39Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "QA",
           "city": "",
-          "changed_at": "2026-12-26T00:09:39Z"
+          "changed_at": "2026-12-29T00:11:12Z"
         },
         "ip2location": {
           "country": "US",
@@ -628403,9 +628403,9 @@
           "changed_at": "2026-12-26T00:09:39Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "GB",
           "city": "",
-          "changed_at": "2026-12-26T00:09:39Z"
+          "changed_at": "2026-12-29T00:11:12Z"
         },
         "ip2location": {
           "country": "GB",
@@ -809143,9 +809143,9 @@
           "changed_at": "2026-12-26T00:09:39Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "MX",
           "city": "",
-          "changed_at": "2026-12-26T00:09:39Z"
+          "changed_at": "2026-12-29T00:11:12Z"
         },
         "ip2location": {
           "country": "US",
@@ -1082528,9 +1082528,9 @@
           "changed_at": "2026-12-26T00:09:39Z"
         },
         "ipinfo": {
-          "country": "US",
+          "country": "CA",
           "city": "",
-          "changed_at": "2026-12-26T00:09:39Z"
+          "changed_at": "2026-12-29T00:11:12Z"
         },
         "ip2location": {
           "country": "GB",
